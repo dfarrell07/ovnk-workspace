@@ -1,0 +1,261 @@
+pure functions
+agent provider selection
+summary formatting
+make target detection
+get_installed_version
+get_installed_version (go list path)
+clean_gomod
+  FAIL: blank-line squeeze
+load_state
+insert_grype_ignore
+ERROR: refusing unscoped ignore while scoped ignores exist for GHSA-scope-mask (example.com/scope-pkg); scope policy requires review
+insert_grype_ignore arg validation
+detect.sh
+detect.sh TEST_CMD fallback ordering
+detect.sh registry resolution
+detect.sh .cve-fix.yaml config parsing
+detect.sh CONTAINER_CMD detection
+detect.sh BUILD_GO_VERSION digest reference
+generated binary duplicate filtering
+generated binary module dispatch (real offline Go builds)
+locate.sh
+insert_grype_ignore fix-state
+Removed ignore: GHSA-fsdup (example.com/fsdup) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/fsdup.yaml
+Removed ignore: GHSA-fsdup-b (example.com/fsdup-b) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/fsdup.yaml
+Removed ignore: GHSA-fsdup-c (example.com/fsdup-c at /tools/go.mod) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/fsdup.yaml
+insert_grype_ignore location
+insert_grype_ignore absent file
+Removed ignore: GHSA-absent-1234 (example.com/absent) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/absent.yaml
+insert_grype_ignore no-ignore-key
+ignore.sh validation
+ignore.sh --no-fix
+ignore.sh commit subject
+ignore.sh all-duplicates
+ignore.sh Unknown severity
+cleanup trap unstages
+auth/infra error taxonomy
+retry backoff
+UNSEEN_NEEDS_REVIEW behavioral (cve_fix_exit_code)
+BUILD_FAILED sets UNSEEN_NEEDS_REVIEW
+fixed-pkgs sentinel
+UNRESOLVED dedup guard anchor
+review-resolved grep -v anchor
+review-resolved skip for also-UNRESOLVED packages
+ignored-pkgs reader preserves NEEDS_REVIEW for also-UNRESOLVED packages
+fix-package.sh env var warnings
+fix-package.sh transient error handling
+unset-env behavioral
+Deleted branch fix-tmp (was 5180e27).
+true
+run_grype behavioral paths
+evidence fallback
+verify_fix_loop (real, agent absent)
+summary commit count
+final rescan gate
+dco_missing_commits
+test failure disambiguation
+scanner-degraded gate check
+gate dedup multi-module CVEs
+gate: review-agent UNRESOLVED suppresses duplicate gate NEEDS_REVIEW
+ignore.sh --fix-state
+ignore.sh --location
+CVE_LINES pipe delimiter
+location-scope derivation
+robust fix-version sort
+remove_grype_ignore
+Removed ignore: GHSA-rm-0001 (example.com/pkg) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm.yaml
+Removed ignore: GHSA-rm-0002 (example.com/fspkg) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-fs.yaml
+Removed ignore: GHSA-rm-0003 (example.com/target) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-multi.yaml
+Removed ignore: GHSA-mlc-0001 (example.com/mlc) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-mlc.yaml
+Removed ignore: GHSA-exc-0001 (example.com/excpkg) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-exc.yaml
+Removed ignore: GHSA-rt-0001 (example.com/rt) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-roundtrip.yaml
+Removed ignore: GHSA-rml-0001 (example.com/rml at /tools/go.mod) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-loc.yaml
+Removed ignore: GHSA-adj-0001 (example.com/first) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-adj.yaml
+Removed ignore: GHSA-dup-0001 (example.com/beta) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-dup.yaml
+Removed ignore: GHSA-last-0001 (example.com/last at /tools/go.mod) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-last.yaml
+Removed ignore: GHSA-twoloc-0001 (example.com/twoloc at /go.mod) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-two-loc.yaml
+Removed ignore: GHSA-twoloc-0001 (example.com/twoloc at /tools/go.mod) from /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/rm-two-loc.yaml
+yaml-integrity does not resurrect ignore commits
+yaml-integrity does not invent ignored-pkgs credit
+yaml-integrity never creates permanent ignore after failed fix
+yaml-integrity no-op (no ignore commits)
+yaml-integrity dedup (same package twice)
+yaml-integrity empty body fallback
+scan-regression CVE grouping
+fix-package.sh exit 5 (transient error)
+scan-regression.sh policy boundary classification
+scan-regression allFixVersions lookup
+scan-regression null-in-fix.versions (leading comma guard)
+select_instream_version
+portability
+TMPDIR support
+ensure_grype checksum install
+preflight_check behavioral
+render_template
+de-submarinerize
+fix-stdlib highest-in-stream selection
+  FAIL: stdlib selects highest in stream
+  FAIL: stdlib build-image-older exits 2
+fix-stdlib skips in-stream prerelease
+fix-stdlib skips Go-native RC (no-hyphen)
+fix-stdlib skips Go-native beta (no-hyphen)
+fix-stdlib skips Go-native alpha (no-hyphen)
+fix-stdlib unknown compiler -> cross-minor needs review
+  FAIL: stdlib unknown cross-minor needs review
+  FAIL: stdlib unknown cross-minor exits 2
+fix-stdlib unknown compiler -> in-stream stable fix selected over prerelease
+fix-stdlib happy path: known compiler, in-stream patch (exit 0)
+fix-stdlib known compiler -> no in-stream fix needs review
+  FAIL: stdlib unsupported by builder needs review
+  FAIL: stdlib no in-stream fix exits 2
+fix-package CVE-persists gate (exit 3)
+fix-package breaking-change gate (exit 2)
+fix-package sibling-replace substring guard: exact match safe skip
+fix-package genuine substring match: safe skip (no exit 3)
+fix-package replace-directive STILL_VULNERABLE gate (exit 3)
+fix-package versioned-replace-to-local: unverifiable → exit 3
+fix-package in-stream version selection (exit 0)
+fix-package Scenario 2: cross-minor-only fallthrough
+packed-binary blindness sentinel
+stale readable binary detection
+existing-entries FIX-AVAILABLE output
+  exit-124 classification: functional test
+  Attempting fix: example/pkg@1.2.3 for GHSA-test-0001
+  TIMEOUT: example/pkg — go get timed out after 120s (transient network error)
+  exit-4 classification: functional test
+  Attempting fix: example/pkg@1.2.3 for GHSA-test-0002
+  NEEDS_REVIEW: example/pkg — selected fix 1.2.3 is unavailable at the current module path; verify advisory version mapping or alternative fixes
+  catch-all exit-code: functional test
+existing-entries stale detection
+existing-entries scoped migration
+existing-entries stale loop skip (already removed from HEAD)
+existing-entries stale dedup CVE+package pair
+detect_opaque_binaries source-only scan
+SKIP_BUILD sentinel lifecycle
+fix-availability amend path
+fix-availability amend fallback (separate commit)
+existing-entries amend path
+existing-entries amend fallback (separate commit)
+existing-entries FIX-NOW-AVAILABLE handling
+fix-package.sh empty-INSTALLED+active-replace guard
+fix-package indirect dep downgrade detection
+fix-package module layout regressions
+fix-package pseudo-version indirect dep no false re-pin
+fix-package indirect dep removed and re-pinned
+fix-package indirect dep truly removed from graph (no re-pin)
+fix-package tidy, vendor and sync timeouts preserve transaction state
+fix-package re-pin go get failure handling
+fix-package re-pin conflict exits 2 not 3
+fix-package exit 4 (version not in module registry)
+fix-package +incompatible major bump detection
+scan-regression retry loop
+fix-package HAS_VENDOR=true: untracked vendor file is staged
+fix-package vendor rollback preserves only original files
+fix-package generated files (end to end)
+fix-package restores the repository's toolchain directive
+fix-stdlib is a pure toolchain edit (HAS_VENDOR=true)
+fix-stdlib toolchain semantics
+stdlib fixes use effective compiler streams
+toolchain helpers
+K8S_VERSION_GUARD submodule detection (real invocation)
+_collect_agent_results real invocation
+_launch_llm_agents real invocation
+WARNING: ignoring out-of-scope reviewer outcome: example.com/residual
+WARNING: ignoring out-of-scope reviewer outcome: example.com/residual
+Agent review hit a transient error (exit 1); retrying in 0s...
+audit_branch_non_cve_files
+fix-stdlib cross-minor guard
+fix-package go-get network failure exits non-zero
+WARNING: GOPROXY=off is set — go get will fail unless packages are cached.
+         Set GOPROXY=https://proxy.golang.org,direct or unset GOPROXY.
+--- Fixing: example.com/foo -> v2.0.0 for CVE-2024-9001 ---
+Updating example.com/foo in go.mod...
+dial tcp: connection refused
+TRANSIENT_ERROR: go get failed with exit 1 (timeout or network error)
+schema-version probe
+fix-all.sh MATCH_COUNT=0 behavioral
+fix-all.sh CLEAN_CMD behavioral
+detect.sh --setup-branch
+Deleted branch fix-devel-cves-2026-10-15 (was 769d7bd).
+Deleted branch fix-devel-cves-2026-10-15-v2 (was 769d7bd).
+generated-file detection
+generated-file reconciliation
+fix-all.sh PR command generation
+_run_companions behavioral
+  Companion: demo...
+  Companion: scan-regression...
+  Companion: existing-entries...
+_grep_pattern behavioral
+_details_section behavioral
+fix-package git commit failure (index lock recovery)
+deep audit regressions
+strict YAML scalar regressions
+current verification evidence boundaries
+ERROR: Current verification scan failed
+ERROR: Invalid Grype evidence: /home/dfarrell07/ovnk/tmp/suite-tmp/cve-fix-test.pyGOFC/scan-policy-reports/final-scan.json
+independent verification regressions
+  Provider environment seen by the subagent:
+    AWS_PROFILE=aws-acm-subm
+  Hint: fix your shell rc / provider config, or add the offending var to
+        'unset-env' in the repo config so subagents don't inherit it.
+native prior-fix confirmation restores lookup side effects
+native workspace repair accepts original GOFLAGS states
+real workspace sync changes are vendored and built before commit
+real offline project build rejects a dependency API break
+real offline scoped repair maintains nested vendor trees
+example.com/tools
+real offline scan retry dispatches generated binaries to their owning module
+real dependency transactions reject new source findings
+current scan verifies advisory removed by prior dependency update
+empty scanner catalogs cannot establish dependency coverage
+prerelease versions and complete dependency metadata rollback
+go.sum
+go.sum
+go.sum
+scanner fallback verifies the requested release
+reviewer reasons replace deterministic reasons in every scope
+module-specific successful repair preserves other review outcomes
+complete native two-module workflow keeps independent outcomes
+detect accepts OpenShift branches independently of argument order
+full-review worker lifetime and YAML regressions
+UTF-8 config and registry input under an ASCII locale
+reviewer real timeouts retry within the attempt limit
+YAML structural audit stays inside the ignore section
+grouped fixes retain usable thresholds and Go pseudo-versions
+native grouped fixes through dispatch and final verification
+go.sum
+go.sum
+go.sum
+go.sum
+go.sum
+go.sum
+go.sum
+tools/go.sum
+executable text cannot imply packed binary coverage failure
+controller-gen annotation matching preserves substantive content
+large generated diffs remain staged
+native versioned replacement verification
+verification reviewer timeouts retry with deterministic fallback
+  Provider environment seen by the subagent:
+    AWS_PROFILE=aws-acm-subm
+  Hint: fix your shell rc / provider config, or add the offending var to
+        'unset-env' in the repo config so subagents don't inherit it.
+ignore edits keep foreign and flow-style entries valid
+stdlib fixes respect workspaces and pre-1.21 modules
+only Shipyard Dapper files select the Shipyard build
+locate reports block replace directives
+configuration rejects nulls and tolerates a BOM
+{"test-command":"make unit"}
+report-only scans leave no branch, commit or state
+existing-entries audits only Go ignores
+verification updates are tested
+repository config cannot inject names or options
+
+=== CVE Fix: config-validation/devel ===
+
+=== CVE Fix: config-validation/devel ===
+repository grype config cannot hide fixable findings
+runs neutralize distribution GOEXPERIMENT defaults
+
+2241/2248 passed
+7 FAILED

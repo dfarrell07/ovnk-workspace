@@ -50,3 +50,4 @@ https://github.com/kubernetes-sigs/kube-agentic-networking.git
 
 # Release
 https://github.com/openshift-eng/ocp-build-data.git
+https://github.com/openshift/ingress-node-firewall

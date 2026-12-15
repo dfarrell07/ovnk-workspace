@@ -1,0 +1,85 @@
+name: Validate Plugin Versions
+
+on:
+  pull_request:
+
+jobs:
+  check-version-bump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check version bumps for changed plugins
+        run: |
+          set -e
+
+          # Discover the remote name (don't assume 'origin')
+          if [ "$(git remote | wc -l)" -ne 1 ]; then
+            echo "ERROR: expected exactly 1 git remote"
+            exit 1
+          fi
+          remote=$(git remote)
+
+          # Fetch the base branch to ensure we have it
+          git fetch "$remote" "${{ github.event.pull_request.base.ref }}"
+
+          base_tip="$remote/${{ github.event.pull_request.base.ref }}"
+          merge_base=$(git merge-base "$base_tip" HEAD)
+
+          # Commands, skills, hooks, and plugin.json vs merge-base
+          changed_plugins=$(git diff --name-only "$merge_base" HEAD -- 'plugins/' | \
+            grep -E '^plugins/[^/]+/(commands|skills|hooks)/|^plugins/[^/]+/\.claude-plugin/plugin\.json$' | \
+            cut -d'/' -f2 | sort -u)
+
+          if [ -z "$changed_plugins" ]; then
+            echo "No plugin code changes detected"
+            exit 0
+          fi
+
+          errors=0
+          for plugin in $changed_plugins; do
+            plugin_json="plugins/$plugin/.claude-plugin/plugin.json"
+
+            if [ ! -f "$plugin_json" ]; then
+              echo "SKIP: $plugin - no plugin.json"
+              continue
+            fi
+
+            # Get current version
+            current=$(jq -r '.version' "$plugin_json")
+
+            # Version on the base branch tip (not merge-base)
+            if git show "$base_tip:$plugin_json" > /tmp/old_plugin.json 2>/dev/null; then
+              old=$(jq -r '.version' /tmp/old_plugin.json)
+            else
+              old="0.0.0"  # New plugin
+            fi
+
+            if [ "$current" = "$old" ]; then
+              echo "::error file=$plugin_json::Plugin '$plugin' has code changes but version not bumped ($old)"
+              errors=$((errors + 1))
+            else
+              # Verify the version actually increased (no downgrades)
+              # Use sort -V (version sort) to compare semver strings
+              lower=$(printf '%s\n%s' "$old" "$current" | sort -V | head -n1)
+              if [ "$lower" != "$old" ]; then
+                echo "::error file=$plugin_json::Plugin '$plugin' version downgraded: $old -> $current (must increase)"
+                errors=$((errors + 1))
+              else
+                echo "OK: $plugin version bumped $old -> $current"
+              fi
+            fi
+          done
+
+          if [ $errors -gt 0 ]; then
+            echo ""
+            echo "::error::$errors plugin(s) need version bumps. Update .claude-plugin/plugin.json for each."
+            exit 1
+          fi

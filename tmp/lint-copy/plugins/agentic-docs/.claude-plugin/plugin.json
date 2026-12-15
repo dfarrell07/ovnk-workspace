@@ -1,0 +1,8 @@
+{
+  "name": "agentic-docs",
+  "description": "Create and maintain AI-optimized documentation for OpenShift",
+  "version": "2.2.12",
+  "author": {
+    "name": "github.com/openshift-eng"
+  }
+}

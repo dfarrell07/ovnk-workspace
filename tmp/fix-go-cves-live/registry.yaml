@@ -1,0 +1,6 @@
+---
+repos:
+  - name: gangway-cli
+    path: ~/ovnk/tmp/fix-go-cves-live/gangway-cli
+  - name: multus-cni
+    path: ~/ovnk/tmp/fix-go-cves-live/multus-cni

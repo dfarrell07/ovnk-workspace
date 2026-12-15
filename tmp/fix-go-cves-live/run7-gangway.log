@@ -1,0 +1,340 @@
+Using current branch: main
+
+=== CVE Fix: gangway-cli/main ===
+Fetching latest changes...
+branch 'fix-main-cves-2026-10-15' set up to track 'origin/main'.
+Fix branch: fix-main-cves-2026-10-15
+/tmp/cve-fix-gangway-cli-main.E84dvm/state.env
+
+Cleaning build artifacts...
+Scanning for CVEs...
+go build .
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0001]  INFO task completed elapsed=98.851µs from=syft task=environment-cataloger
+[0001]  INFO task completed elapsed=90.777µs from=syft task=perl-cpan-meta-cataloger
+[0001]  INFO task completed elapsed=151.929µs from=syft task=alpm-db-cataloger
+[0001]  INFO task completed elapsed=157.372µs from=syft task=rpm-db-cataloger
+[0001]  INFO task completed elapsed=83.376µs from=syft task=dotnet-packages-lock-cataloger
+[0001]  INFO task completed elapsed=232.55µs from=syft task=erlang-otp-application-cataloger
+[0001]  INFO task completed elapsed=153.186µs from=syft task=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=207.337µs from=syft task=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=222.494µs from=syft task=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=118.645µs from=syft task=python-installed-package-cataloger
+[0001]  INFO task completed elapsed=341.572µs from=syft task=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=137.903µs from=syft task=java-archive-cataloger
+[0001]  INFO task completed elapsed=332.174µs from=syft task=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=447.963µs from=syft task=python-package-cataloger
+[0001]  INFO task completed elapsed=98.085µs from=syft task=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=525.615µs from=syft task=conan-cataloger
+[0001]  INFO task completed elapsed=104.59µs from=syft task=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=528.056µs from=syft task=deb-archive-cataloger
+[0001]  INFO task completed elapsed=108.262µs from=syft task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=568.906µs from=syft task=rust-cargo-lock-cataloger
+[0001]  INFO task completed elapsed=640.977µs from=syft task=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=649.066µs from=syft task=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=682.719µs from=syft task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=769.159µs from=syft task=r-package-cataloger
+[0001]  INFO task completed elapsed=93.594µs from=syft task=homebrew-cataloger
+[0001]  INFO task completed elapsed=458.244µs from=syft task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=77.055µs from=syft task=apple-app-bundle-cataloger
+[0001]  INFO task completed elapsed=75.707µs from=syft task=conda-meta-cataloger
+[0001]  INFO task completed elapsed=804.427µs from=syft task=java-pom-cataloger
+[0001]  INFO task completed elapsed=848.958µs from=syft task=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=340.95µs from=syft task=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=541.289µs from=syft task=perl-cpan-installed-cataloger
+[0001]  INFO task completed elapsed=887.125µs from=syft task=java-gradle-lockfile-cataloger
+[0001]  INFO task completed elapsed=966.56µs from=syft task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=424.699µs from=syft task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=936.908µs from=syft task=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=430.217µs from=syft task=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=986.566µs from=syft task=apk-db-cataloger
+[0001]  INFO task completed elapsed=1.013773ms from=syft task=php-composer-lock-cataloger
+[0001]  INFO task completed elapsed=437.893µs from=syft task=wordpress-plugins-cataloger
+[0001]  INFO task completed elapsed=1.092367ms from=syft task=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=1.11548ms from=syft task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=1.154676ms from=syft task=haskell-cataloger
+[0001]  INFO task completed elapsed=1.20133ms from=syft task=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=735.687µs from=syft task=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=1.245397ms from=syft task=opam-cataloger
+[0001]  INFO task completed elapsed=1.359542ms from=syft task=portage-cataloger
+[0001]  INFO task completed elapsed=387.375µs from=syft task=nix-cataloger
+[0001]  INFO task completed elapsed=1.821838ms from=syft task=safetensors-cataloger
+[0001]  INFO task completed elapsed=2.334775ms from=syft task=snap-cataloger
+[0001]  INFO task completed elapsed=2.334494ms from=syft task=gguf-cataloger
+[0001]  INFO task completed elapsed=3.00426ms from=syft task=cocoapods-cataloger
+[0001]  INFO task completed elapsed=2.783511ms from=syft task=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=1.023489ms from=syft task=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=4.691723ms from=syft task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=11.90122ms from=syft task=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=52.650408ms from=syft task=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=74.875908ms from=syft task=go-module-file-cataloger
+[0001]  INFO task completed elapsed=598ns from=syft task=file-content-cataloger
+[0001]  INFO task completed elapsed=228.237µs from=syft task=file-metadata-cataloger
+[0001]  INFO task completed elapsed=4.593191ms from=syft task=file-executable-cataloger
+[0001]  INFO task completed elapsed=32.807996ms from=syft task=file-digest-cataloger
+[0001]  INFO task completed elapsed=1.904032ms from=syft task=relationships-cataloger
+[0001]  INFO task completed elapsed=551.862µs from=syft task=unknowns-labeler
+[0001]  INFO task completed elapsed=9.239µs from=syft task=os-feature-detection
+[0001]  INFO gathered packages packages=17 time=1.082453667s
+[0001]  INFO loaded DB status=valid time=1.302145412s
+[0001]  INFO found 9 vulnerability matches across 17 packages
+[0001]  INFO found vulnerability matches time=59.54122ms
+Found 9 actionable CVE finding(s) in gangway-cli/main.
+NAME    INSTALLED  FIXED-IN  VULNERABILITY  SEVERITY
+stdlib  go1.26.8   1.26.9    GO-2026-6612   Critical
+stdlib  go1.26.8   1.26.9    GO-2026-6603   High
+stdlib  go1.26.8   1.26.9    GO-2026-6611   High
+stdlib  go1.26.8   1.27.2    GO-2026-6608   High
+stdlib  go1.26.8   1.27.2    GO-2026-6607   High
+stdlib  go1.26.8   1.27.2    GO-2026-6613   High
+stdlib  go1.26.8   1.27.2    GO-2026-6605   High
+stdlib  go1.26.8   1.26.9    GO-2026-6610   High
+stdlib  go1.26.8   1.26.9    GO-2026-6617   Unknown
+
+--- Fixing CVEs ---
+--- Fixing stdlib: go 1.27.2 for GO-2026-6603 GO-2026-6605 GO-2026-6607 GO-2026-6608 GO-2026-6610 GO-2026-6611 GO-2026-6612 GO-2026-6613 GO-2026-6617 ---
+NOTE: build image Go version unknown; limiting toolchain edits to same-minor patches
+Setting toolchain directive to go1.26.9...
+NOTE: go.mod go 1.20 is in minor stream 1.20, not 1.26; leaving as-is
+NEEDS_REVIEW: stdlib — go.mod (effective Go 1.20 -> toolchain go1.26.9): cross-minor toolchain change needs build-image evidence
+
+
+Running tests...
+go test ./...
+?   	github.com/openshift-eng/gangway-cli	[no test files]
+?   	github.com/openshift-eng/gangway-cli/cmd	[no test files]
+?   	github.com/openshift-eng/gangway-cli/pkg/api	[no test files]
+Final scan...
+go build .
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0001]  INFO task completed elapsed=68.887µs from=syft task=environment-cataloger
+[0001]  INFO task completed elapsed=147.067µs from=syft task=perl-cpan-meta-cataloger
+[0001]  INFO task completed elapsed=155.59µs from=syft task=erlang-otp-application-cataloger
+[0001]  INFO task completed elapsed=211.967µs from=syft task=r-package-cataloger
+[0001]  INFO task completed elapsed=178.561µs from=syft task=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=219.457µs from=syft task=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=86.507µs from=syft task=dotnet-packages-lock-cataloger
+[0001]  INFO task completed elapsed=123.814µs from=syft task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=270.285µs from=syft task=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=292.534µs from=syft task=alpm-db-cataloger
+[0001]  INFO task completed elapsed=239.482µs from=syft task=deb-archive-cataloger
+[0001]  INFO task completed elapsed=291.948µs from=syft task=apk-db-cataloger
+[0001]  INFO task completed elapsed=159.922µs from=syft task=nix-cataloger
+[0001]  INFO task completed elapsed=390.215µs from=syft task=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=395.641µs from=syft task=rpm-db-cataloger
+[0001]  INFO task completed elapsed=492.328µs from=syft task=cocoapods-cataloger
+[0001]  INFO task completed elapsed=463.14µs from=syft task=rust-cargo-lock-cataloger
+[0001]  INFO task completed elapsed=121.467µs from=syft task=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=87.055µs from=syft task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=575.396µs from=syft task=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=560.802µs from=syft task=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=637.723µs from=syft task=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=686.174µs from=syft task=portage-cataloger
+[0001]  INFO task completed elapsed=684.837µs from=syft task=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=699.173µs from=syft task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=80.436µs from=syft task=apple-app-bundle-cataloger
+[0001]  INFO task completed elapsed=84.184µs from=syft task=conda-meta-cataloger
+[0001]  INFO task completed elapsed=104.015µs from=syft task=snap-cataloger
+[0001]  INFO task completed elapsed=349.913µs from=syft task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=916.471µs from=syft task=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=924.105µs from=syft task=python-package-cataloger
+[0001]  INFO task completed elapsed=979.89µs from=syft task=haskell-cataloger
+[0001]  INFO task completed elapsed=1.016614ms from=syft task=opam-cataloger
+[0001]  INFO task completed elapsed=1.054192ms from=syft task=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=1.105956ms from=syft task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=1.054576ms from=syft task=java-pom-cataloger
+[0001]  INFO task completed elapsed=1.141038ms from=syft task=conan-cataloger
+[0001]  INFO task completed elapsed=858.061µs from=syft task=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=654.353µs from=syft task=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=89.912µs from=syft task=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=684.824µs from=syft task=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=488.512µs from=syft task=gguf-cataloger
+[0001]  INFO task completed elapsed=845.769µs from=syft task=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=973.238µs from=syft task=perl-cpan-installed-cataloger
+[0001]  INFO task completed elapsed=116.676µs from=syft task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=1.139743ms from=syft task=python-installed-package-cataloger
+[0001]  INFO task completed elapsed=782.082µs from=syft task=wordpress-plugins-cataloger
+[0001]  INFO task completed elapsed=1.065808ms from=syft task=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=752.953µs from=syft task=homebrew-cataloger
+[0001]  INFO task completed elapsed=97.035µs from=syft task=safetensors-cataloger
+[0001]  INFO task completed elapsed=1.446177ms from=syft task=java-gradle-lockfile-cataloger
+[0001]  INFO task completed elapsed=1.347625ms from=syft task=java-archive-cataloger
+[0001]  INFO task completed elapsed=1.498082ms from=syft task=php-composer-lock-cataloger
+[0001]  INFO task completed elapsed=1.525388ms from=syft task=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=3.077495ms from=syft task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=8.785593ms from=syft task=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=54.671586ms from=syft task=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=70.354678ms from=syft task=go-module-file-cataloger
+[0001]  INFO task completed elapsed=739ns from=syft task=file-content-cataloger
+[0001]  INFO task completed elapsed=402.444µs from=syft task=file-metadata-cataloger
+[0001]  INFO task completed elapsed=2.650902ms from=syft task=file-executable-cataloger
+[0001]  INFO task completed elapsed=32.964442ms from=syft task=file-digest-cataloger
+[0001]  INFO task completed elapsed=1.239735ms from=syft task=relationships-cataloger
+[0001]  INFO task completed elapsed=339.645µs from=syft task=unknowns-labeler
+[0001]  INFO task completed elapsed=6.253µs from=syft task=os-feature-detection
+[0001]  INFO gathered packages packages=17 time=1.070350931s
+[0001]  INFO loaded DB status=valid time=1.296689595s
+[0001]  INFO found 9 vulnerability matches across 17 packages
+[0001]  INFO found vulnerability matches time=61.755928ms
+NAME    INSTALLED  FIXED IN         TYPE       VULNERABILITY  SEVERITY  EPSS         RISK   
+stdlib  go1.26.8   1.26.9           go-module  GO-2026-6612   Critical  0.6% (46th)  0.5    
+stdlib  go1.26.8   1.26.9           go-module  GO-2026-6603   High      0.6% (45th)  0.4    
+stdlib  go1.26.8   1.26.9           go-module  GO-2026-6611   High      0.6% (45th)  0.4    
+stdlib  go1.26.8   *1.26.9, 1.27.2  go-module  GO-2026-6608   High      0.4% (32nd)  0.3    
+stdlib  go1.26.8   *1.26.9, 1.27.2  go-module  GO-2026-6607   High      0.4% (31st)  0.3    
+stdlib  go1.26.8   *1.26.9, 1.27.2  go-module  GO-2026-6613   High      0.3% (22nd)  0.2    
+stdlib  go1.26.8   *1.26.9, 1.27.2  go-module  GO-2026-6605   High      0.3% (22nd)  0.2    
+stdlib  go1.26.8   1.26.9           go-module  GO-2026-6610   High      0.3% (21st)  0.2    
+stdlib  go1.26.8   1.26.9           go-module  GO-2026-6617   Unknown   0.2% (7th)   < 0.1
+
+--- Subagent Verification ---
+
+Verification iteration 1/3...
+  Companion: scan-regression...
+  Companion: existing-entries...
+  Companion: fix-availability...
+  Companion: yaml-integrity...
+  Subagent: existing-entries...
+  Subagent: fix-availability...
+  Subagent: scan-regression...
+  Subagent: yaml-integrity...
+  existing-entries: PASS (issues: 0)
+  fix-availability: PASS (issues: 0)
+  scan-regression: PASS (issues: 0)
+  yaml-integrity: PASS (issues: 0)
+All subagents passed.
+
+--- Agent Review ---
+go build .
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0001]  INFO task completed elapsed=107.888µs from=syft task=environment-cataloger
+[0001]  INFO task completed elapsed=154.915µs from=syft task=perl-cpan-meta-cataloger
+[0001]  INFO task completed elapsed=123.277µs from=syft task=r-package-cataloger
+[0001]  INFO task completed elapsed=226.379µs from=syft task=erlang-otp-application-cataloger
+[0001]  INFO task completed elapsed=88.706µs from=syft task=dotnet-packages-lock-cataloger
+[0001]  INFO task completed elapsed=200.11µs from=syft task=java-gradle-lockfile-cataloger
+[0001]  INFO task completed elapsed=153.41µs from=syft task=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=224.799µs from=syft task=haskell-cataloger
+[0001]  INFO task completed elapsed=224.49µs from=syft task=rpm-db-cataloger
+[0001]  INFO task completed elapsed=268.208µs from=syft task=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=380.16µs from=syft task=python-package-cataloger
+[0001]  INFO task completed elapsed=357.494µs from=syft task=conan-cataloger
+[0001]  INFO task completed elapsed=307.814µs from=syft task=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=353.28µs from=syft task=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=415.837µs from=syft task=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=452.437µs from=syft task=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=422.212µs from=syft task=rust-cargo-lock-cataloger
+[0001]  INFO task completed elapsed=489.954µs from=syft task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=450.721µs from=syft task=cocoapods-cataloger
+[0001]  INFO task completed elapsed=493.032µs from=syft task=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=520.411µs from=syft task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=530.732µs from=syft task=deb-archive-cataloger
+[0001]  INFO task completed elapsed=574.695µs from=syft task=php-composer-lock-cataloger
+[0001]  INFO task completed elapsed=576.889µs from=syft task=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=587.044µs from=syft task=java-pom-cataloger
+[0001]  INFO task completed elapsed=657.999µs from=syft task=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=629.761µs from=syft task=opam-cataloger
+[0001]  INFO task completed elapsed=660.249µs from=syft task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=703.694µs from=syft task=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=692.445µs from=syft task=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=694.445µs from=syft task=apk-db-cataloger
+[0001]  INFO task completed elapsed=695.048µs from=syft task=alpm-db-cataloger
+[0001]  INFO task completed elapsed=762.366µs from=syft task=portage-cataloger
+[0001]  INFO task completed elapsed=122.087µs from=syft task=safetensors-cataloger
+[0001]  INFO task completed elapsed=420.612µs from=syft task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=666.855µs from=syft task=java-archive-cataloger
+[0001]  INFO task completed elapsed=758.764µs from=syft task=python-installed-package-cataloger
+[0001]  INFO task completed elapsed=654.272µs from=syft task=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=670.439µs from=syft task=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=961.305µs from=syft task=nix-cataloger
+[0001]  INFO task completed elapsed=762.756µs from=syft task=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=1.038679ms from=syft task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=869.262µs from=syft task=wordpress-plugins-cataloger
+[0001]  INFO task completed elapsed=953.668µs from=syft task=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=1.189559ms from=syft task=perl-cpan-installed-cataloger
+[0001]  INFO task completed elapsed=1.148796ms from=syft task=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=1.017123ms from=syft task=homebrew-cataloger
+[0001]  INFO task completed elapsed=1.284341ms from=syft task=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=1.289169ms from=syft task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=1.079369ms from=syft task=apple-app-bundle-cataloger
+[0001]  INFO task completed elapsed=1.145679ms from=syft task=snap-cataloger
+[0001]  INFO task completed elapsed=1.372084ms from=syft task=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=1.187994ms from=syft task=gguf-cataloger
+[0001]  INFO task completed elapsed=1.27337ms from=syft task=conda-meta-cataloger
+[0001]  INFO task completed elapsed=4.930332ms from=syft task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=11.843826ms from=syft task=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=52.039802ms from=syft task=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=66.285436ms from=syft task=go-module-file-cataloger
+[0001]  INFO task completed elapsed=395ns from=syft task=file-content-cataloger
+[0001]  INFO task completed elapsed=300.456µs from=syft task=file-metadata-cataloger
+[0001]  INFO task completed elapsed=4.237595ms from=syft task=file-executable-cataloger
+[0001]  INFO task completed elapsed=32.925825ms from=syft task=file-digest-cataloger
+[0001]  INFO task completed elapsed=1.20777ms from=syft task=relationships-cataloger
+[0001]  INFO task completed elapsed=348.855µs from=syft task=unknowns-labeler
+[0001]  INFO task completed elapsed=1.391µs from=syft task=os-feature-detection
+[0001]  INFO gathered packages packages=17 time=1.092552443s
+[0001]  INFO loaded DB status=valid time=1.319872677s
+[0001]  INFO found 9 vulnerability matches across 17 packages
+[0001]  INFO found vulnerability matches time=63.879524ms
+Invoking claude for review...
+## Review: gangway-cli `main` — stdlib
+
+### 1. Committed fixes
+
+The only change is to `go.mod`. The `go` directive stays at **1.20**, and a `toolchain go1.26.9` directive was proposed. No other package fixes are listed, so there is nothing else to verify.
+
+Keeping `go 1.20` is correct. The language directive controls library and consumer compatibility, and raising it is not a stdlib fix. That part should not be changed.
+
+### 2. Why stdlib is still unfixed
+
+- **The current scan is not clean.** stdlib still reports `go1.26.8` installed, with 9 advisories:
+  - GO-2026-6612 (Critical)
+  - GO-2026-6603, -6611, -6608, -6607, -6613, -6605, -6610 (High)
+  - GO-2026-6617 (Unknown)
+  
+  All are fixed in 1.26.9. Some also list 1.27.2. So the scanned artifact was still built with a 1.26.8 compiler.
+- **The build compiler is unknown.** The `toolchain` line only takes effect if the build allows toolchain switching. It does nothing under `GOTOOLCHAIN=local` or in an offline or hermetic builder, which is common in CI and container images. Editing `go.mod` alone cannot prove the shipped binary links a patched stdlib.
+- **Toolchain line with `go 1.20`.** The `toolchain` directive was added in Go 1.21. Pairing it with `go 1.20` works on 1.21+ tooling. However, any consumer or older tooling still on the 1.20 line will not act on it. Maintainers should confirm that every environment that builds this repo reads it.
+- **No custom compiler has been identified.** If the build uses a vendor or FIPS Go toolchain, the fix must come from that vendor's patched 1.26.9-equivalent. Swapping in stock Go based only on this version comparison would not be appropriate.
+
+**What maintainers need to decide:**
+1. Identify the builder image and its Go version.
+2. Move that image to Go ≥ 1.26.9, or 1.27.2 if moving to the 1.27 line is acceptable, or to the vendor-patched equivalent.
+3. Rebuild and rescan to confirm stdlib reports 1.26.9 or later.
+
+The `toolchain` line can stay as a floor, but on its own it does not close these advisories.
+
+### 3. Regressions
+
+No new packages or advisories appear in the scan. All nine findings are pre-existing stdlib issues. No `IGNORED` outcomes are involved.
+
+### 4. Ignore policy
+
+No `.grype.yaml` entries for stdlib or these advisories appear in the evidence. I see no scoped/unscoped conflict.
+
+UNRESOLVED: stdlib — scan still reports go1.26.8 and the builder's Go version is unknown, so the `toolchain go1.26.9` edit alone does not show the compiled stdlib is patched; the builder image must move to Go ≥1.26.9 (or a vendor-patched equivalent) and be rescanned (need team input)
+
+=== Review Summary ===
+UNRESOLVED: stdlib — scan still reports go1.26.8 and the builder's Go version is unknown, so the `toolchain go1.26.9` edit alone does not show the compiled stdlib is patched; the builder image must move to Go ≥1.26.9 (or a vendor-patched equivalent) and be rescanned (need team input)
+
+--- Final Rescan Gate ---
+WARNING: 9 actionable CVE(s) still present after all fixes:
+  GO-2026-6603 stdlib go1.26.8 /gangway-cli
+  GO-2026-6605 stdlib go1.26.8 /gangway-cli
+  GO-2026-6607 stdlib go1.26.8 /gangway-cli
+  GO-2026-6608 stdlib go1.26.8 /gangway-cli
+  GO-2026-6610 stdlib go1.26.8 /gangway-cli
+  GO-2026-6611 stdlib go1.26.8 /gangway-cli
+  GO-2026-6612 stdlib go1.26.8 /gangway-cli
+  GO-2026-6613 stdlib go1.26.8 /gangway-cli
+  GO-2026-6617 stdlib go1.26.8 /gangway-cli
+
+--- Summary: gangway-cli/main ---
+Fix branch: fix-main-cves-2026-10-15
+Fixed: 0 pkgs / 0 CVEs · Ignored: 0 · Needs Review: 2 · Outstanding: 9 · Run time: 38s
+NEEDS_REVIEW: stdlib — go.mod (effective Go 1.20 -> toolchain go1.26.9): cross-minor toolchain change needs build-image evidence
+NEEDS_REVIEW: 9 CVE(s) still present after fixes
+No commits; removed the empty fix branch.

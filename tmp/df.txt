@@ -1,0 +1,8 @@
+Filesystem                                             Size  Used Avail Use% Mounted on
+/dev/mapper/luks-7a66a652-c005-43ed-ac1d-e14585e5542d  237G  215G   20G  92% /
+/dev/mapper/luks-7a66a652-c005-43ed-ac1d-e14585e5542d  237G  215G   20G  92% /home
+tmpfs                                                  7.7G  5.4G  2.4G  70% /tmp
+/dev/mapper/luks-7a66a652-c005-43ed-ac1d-e14585e5542d  237G  215G   20G  92% /
+ Docker Root Dir: /var/lib/docker
+352K	/home/dfarrell07/.cache/fgc-run
+0	/home/dfarrell07/.cache/fgc-suite

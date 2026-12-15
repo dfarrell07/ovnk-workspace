@@ -1,0 +1,13 @@
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           7.7G  4.8G  3.0G  62% /tmp
+94M	/tmp/laptop-setup-lint-20261012
+102M	/tmp/go-build3153406735
+106M	/tmp/cve-fix-test.LaAun6
+306M	/tmp/opm-containers-image-cache-3750725498
+570M	/tmp/laptop-setup-pr-review-20261012
+602M	/tmp/go-build1361513980
+661M	/tmp/go-build679499773
+1.8G	/tmp/claude-1000
+     Filesystem   space   quota   limit   grace   files   quota   limit   grace
+          tmpfs    128K   6301M   6301M              12       0       0        
+          tmpfs   4817M   6301M   6301M            147k       0       0        

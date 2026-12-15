@@ -1,0 +1,98 @@
+Installing checksum-verified grype v0.120.1 to /home/dfarrell07/ovnk/openshift-eng/ai-helpers/plugins/fix-go-cves/scripts/../bin...
+grype v0.120.1 installed to /home/dfarrell07/ovnk/openshift-eng/ai-helpers/plugins/fix-go-cves/scripts/../bin/grype
+Using current branch: main
+
+=== CVE Fix: gangway-cli/main ===
+Fetching latest changes...
+branch 'fix-main-cves-2026-10-14' set up to track 'origin/main'.
+Fix branch: fix-main-cves-2026-10-14
+/tmp/cve-fix-gangway-cli-main.geE8Qr.env
+
+Cleaning build artifacts...
+Scanning for CVEs...
+go build .
+go: downloading k8s.io/apimachinery v0.27.2
+go: downloading github.com/spf13/cobra v1.7.0
+go: downloading k8s.io/utils v0.0.0-20230209194617-a36077c30491
+go: downloading k8s.io/klog/v2 v2.90.1
+go: downloading github.com/go-logr/logr v1.2.3
+WARNING: uncomparable Go compiler marker (go1.26.8-X:nodwarf5) — stdlib coverage unknown: ./gangway-cli
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0000]  INFO downloading new vulnerability DB
+[0001]  INFO task completed elapsed=90.703µs from=syft task=environment-cataloger
+[0001]  INFO task completed elapsed=120.301µs from=syft task=perl-cpan-meta-cataloger
+[0001]  INFO task completed elapsed=137.292µs from=syft task=alpm-db-cataloger
+[0001]  INFO task completed elapsed=106.654µs from=syft task=ruby-gemfile-cataloger
+[0001]  INFO task completed elapsed=183.321µs from=syft task=r-package-cataloger
+[0001]  INFO task completed elapsed=118.89µs from=syft task=swift-package-manager-cataloger
+[0001]  INFO task completed elapsed=181.137µs from=syft task=php-composer-lock-cataloger
+[0001]  INFO task completed elapsed=204.103µs from=syft task=python-package-cataloger
+[0001]  INFO task completed elapsed=332.774µs from=syft task=dart-pubspec-cataloger
+[0001]  INFO task completed elapsed=289.162µs from=syft task=conan-cataloger
+[0001]  INFO task completed elapsed=264.439µs from=syft task=haskell-cataloger
+[0001]  INFO task completed elapsed=124.539µs from=syft task=python-installed-package-cataloger
+[0001]  INFO task completed elapsed=137.624µs from=syft task=java-archive-cataloger
+[0001]  INFO task completed elapsed=330.763µs from=syft task=erlang-rebar-lock-cataloger
+[0001]  INFO task completed elapsed=402.174µs from=syft task=apk-db-cataloger
+[0001]  INFO task completed elapsed=401.497µs from=syft task=portage-cataloger
+[0001]  INFO task completed elapsed=446.831µs from=syft task=vcpkg-manifest-cataloger
+[0001]  INFO task completed elapsed=427.925µs from=syft task=elixir-mix-lock-cataloger
+[0001]  INFO task completed elapsed=432.057µs from=syft task=java-gradle-lockfile-cataloger
+[0001]  INFO task completed elapsed=541.381µs from=syft task=dart-pubspec-lock-cataloger
+[0001]  INFO task completed elapsed=204.622µs from=syft task=dpkg-db-cataloger
+[0001]  INFO task completed elapsed=527.645µs from=syft task=erlang-otp-application-cataloger
+[0001]  INFO task completed elapsed=483.079µs from=syft task=swipl-pack-cataloger
+[0001]  INFO task completed elapsed=614.069µs from=syft task=cargo-auditable-binary-cataloger
+[0001]  INFO task completed elapsed=624.777µs from=syft task=rust-cargo-lock-cataloger
+[0001]  INFO task completed elapsed=116.803µs from=syft task=conda-meta-cataloger
+[0001]  INFO task completed elapsed=617.126µs from=syft task=opam-cataloger
+[0001]  INFO task completed elapsed=138.94µs from=syft task=snap-cataloger
+[0001]  INFO task completed elapsed=92.62µs from=syft task=gguf-cataloger
+[0001]  INFO task completed elapsed=407.856µs from=syft task=perl-cpan-installed-cataloger
+[0001]  INFO task completed elapsed=838.997µs from=syft task=java-pom-cataloger
+[0001]  INFO task completed elapsed=566.165µs from=syft task=pe-binary-package-cataloger
+[0001]  INFO task completed elapsed=599.823µs from=syft task=elf-binary-package-cataloger
+[0001]  INFO task completed elapsed=498.586µs from=syft task=linux-kernel-cataloger
+[0001]  INFO task completed elapsed=914.62µs from=syft task=php-pear-serialized-cataloger
+[0001]  INFO task completed elapsed=657.466µs from=syft task=github-actions-usage-cataloger
+[0001]  INFO task completed elapsed=583.549µs from=syft task=php-interpreter-cataloger
+[0001]  INFO task completed elapsed=1.023703ms from=syft task=cocoapods-cataloger
+[0001]  INFO task completed elapsed=387.926µs from=syft task=dotnet-packages-lock-cataloger
+[0001]  INFO task completed elapsed=752.761µs from=syft task=github-action-workflow-usage-cataloger
+[0001]  INFO task completed elapsed=666.687µs from=syft task=wordpress-plugins-cataloger
+[0001]  INFO task completed elapsed=875.345µs from=syft task=nix-cataloger
+[0001]  INFO task completed elapsed=1.173342ms from=syft task=rpm-archive-cataloger
+[0001]  INFO task completed elapsed=840.254µs from=syft task=java-jvm-cataloger
+[0001]  INFO task completed elapsed=989.897µs from=syft task=lua-rock-cataloger
+[0001]  INFO task completed elapsed=733.558µs from=syft task=terraform-lock-cataloger
+[0001]  INFO task completed elapsed=1.286921ms from=syft task=deb-archive-cataloger
+[0001]  INFO task completed elapsed=788.169µs from=syft task=apple-app-bundle-cataloger
+[0001]  INFO task completed elapsed=831.29µs from=syft task=homebrew-cataloger
+[0001]  INFO task completed elapsed=88.443µs from=syft task=safetensors-cataloger
+[0001]  INFO task completed elapsed=1.39576ms from=syft task=ruby-gemspec-cataloger
+[0001]  INFO task completed elapsed=1.487426ms from=syft task=javascript-lock-cataloger
+[0001]  INFO task completed elapsed=1.589944ms from=syft task=rpm-db-cataloger
+[0001]  INFO task completed elapsed=1.460931ms from=syft task=binary-classifier-cataloger
+[0001]  INFO task completed elapsed=2.652353ms from=syft task=graalvm-native-image-cataloger
+[0001]  INFO task completed elapsed=8.413553ms from=syft task=dotnet-deps-binary-cataloger
+[0001]  INFO task completed elapsed=58.808287ms from=syft task=go-module-binary-cataloger
+[0001]  INFO task completed elapsed=298.296594ms from=syft task=go-module-file-cataloger
+[0001]  INFO task completed elapsed=521ns from=syft task=file-content-cataloger
+[0001]  INFO task completed elapsed=384.174µs from=syft task=file-metadata-cataloger
+[0001]  INFO task completed elapsed=3.156896ms from=syft task=file-executable-cataloger
+[0001]  INFO task completed elapsed=39.496987ms from=syft task=file-digest-cataloger
+[0001]  INFO task completed elapsed=1.948745ms from=syft task=relationships-cataloger
+[0001]  INFO task completed elapsed=596.338µs from=syft task=unknowns-labeler
+[0001]  INFO task completed elapsed=1.502µs from=syft task=os-feature-detection
+[0001]  INFO gathered packages packages=17 time=1.326591454s
+[0066]  INFO downloaded vulnerability DB time=1m6.212411011s url=https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-10-14T00:28:57Z_1791959434.tar.zst?checksum=sha256%3A30d8bcd3c09e03c9f734c522e104c1387e285e3f6e33da2ee7b55f521daadb3f
+[0170]  INFO updated vulnerability DB from=2026-10-13T06:35:20Z to=2026-10-14T06:30:34Z version=v6.1.10
+[0174]  INFO loaded DB status=valid time=2m54.568041629s
+[0174]  INFO found 0 vulnerability matches across 17 packages
+[0174]  INFO found vulnerability matches time=94.118364ms
+No dependency CVEs found, but binary stdlib coverage is unknown —
+stdlib CVE coverage is unknown, so gangway-cli/main is NOT reported clean.
+NEEDS_REVIEW: packed/opaque binaries or compiler metadata block stdlib scanning — rebuild with a supported compiler and without packing, then re-run.
+Deleted branch fix-main-cves-2026-10-14 (was eb0755f).
+exit=2

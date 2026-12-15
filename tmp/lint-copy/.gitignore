@@ -1,0 +1,59 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin
+
+# editor and IDE paraphernalia
+.idea
+*.swp
+*.swo
+*~
+.vscode
+.cursor
+.envrc
+.DS_Store
+
+# MCP config (contains auth tokens)
+.mcp.json
+
+.kube
+/kubeconfig
+.docker
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.egg
+
+# Generated documentation site
+/public/
+/site/docs/categories/
+/site/docs/index.md
+/site/docs/plugins/
+/site/mkdocs.yml
+
+# Local settings
+*.local.*
+
+# Claude's settings for this repository
+.claude/*
+!.claude/settings.json
+
+# Working directories for skills
+.work/
+
+# Various logs and metrics tracking info
+*.log
+.anonymous_id
+
+# Local eval run output and harness state (never commit)
+/eval/
+/tmp/

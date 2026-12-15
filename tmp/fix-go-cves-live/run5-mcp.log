@@ -1,0 +1,1924 @@
+Using current branch: main
+
+=== CVE Fix: ovn-kubernetes-mcp/main ===
+Fetching latest changes...
+branch 'fix-main-cves-2026-10-15' set up to track 'origin/main'.
+Fix branch: fix-main-cves-2026-10-15
+/tmp/cve-fix-ovn-kubernetes-mcp-main.KV8CkP.env
+
+Cleaning build artifacts...
+Scanning for CVEs...
+go build -o /home/dfarrell07/ovnk/tmp/fix-go-cves-live/ovn-kubernetes-mcp/_output/ovnk-mcp-server cmd/ovnk-mcp-server/main.go
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0003]  INFO task completed elapsed=186.161056ms from=syft task=environment-cataloger
+[0003]  INFO task completed elapsed=68.373395ms from=syft task=java-pom-cataloger
+[0003]  INFO task completed elapsed=68.328724ms from=syft task=swipl-pack-cataloger
+[0003]  INFO task completed elapsed=68.63464ms from=syft task=apk-db-cataloger
+[0003]  INFO task completed elapsed=68.542303ms from=syft task=r-package-cataloger
+[0003]  INFO task completed elapsed=68.648725ms from=syft task=rpm-db-cataloger
+[0003]  INFO task completed elapsed=68.726197ms from=syft task=conan-cataloger
+[0003]  INFO task completed elapsed=153.825µs from=syft task=dotnet-packages-lock-cataloger
+[0003]  INFO task completed elapsed=68.716019ms from=syft task=vcpkg-manifest-cataloger
+[0003]  INFO task completed elapsed=215.716µs from=syft task=python-installed-package-cataloger
+[0003]  INFO task completed elapsed=68.876433ms from=syft task=perl-cpan-meta-cataloger
+[0003]  INFO task completed elapsed=68.869008ms from=syft task=erlang-rebar-lock-cataloger
+[0003]  INFO task completed elapsed=68.881904ms from=syft task=alpm-db-cataloger
+[0003]  INFO task completed elapsed=68.930852ms from=syft task=dart-pubspec-cataloger
+[0003]  INFO task completed elapsed=69.073073ms from=syft task=erlang-otp-application-cataloger
+[0003]  INFO task completed elapsed=69.065761ms from=syft task=ruby-gemspec-cataloger
+[0003]  INFO task completed elapsed=69.173652ms from=syft task=deb-archive-cataloger
+[0003]  INFO task completed elapsed=69.241656ms from=syft task=rpm-archive-cataloger
+[0003]  INFO task completed elapsed=69.214005ms from=syft task=php-pear-serialized-cataloger
+[0003]  INFO task completed elapsed=69.438046ms from=syft task=haskell-cataloger
+[0003]  INFO task completed elapsed=68.778972ms from=syft task=elixir-mix-lock-cataloger
+[0003]  INFO task completed elapsed=69.444399ms from=syft task=java-gradle-lockfile-cataloger
+[0003]  INFO task completed elapsed=69.589639ms from=syft task=rust-cargo-lock-cataloger
+[0003]  INFO task completed elapsed=69.783955ms from=syft task=ruby-gemfile-cataloger
+[0003]  INFO task completed elapsed=69.955484ms from=syft task=php-composer-lock-cataloger
+[0003]  INFO task completed elapsed=70.148734ms from=syft task=swift-package-manager-cataloger
+[0003]  INFO task completed elapsed=70.474875ms from=syft task=dpkg-db-cataloger
+[0003]  INFO task completed elapsed=70.544771ms from=syft task=dart-pubspec-lock-cataloger
+[0003]  INFO task completed elapsed=70.52292ms from=syft task=cocoapods-cataloger
+[0003]  INFO task completed elapsed=70.528964ms from=syft task=opam-cataloger
+[0003]  INFO task completed elapsed=70.620049ms from=syft task=python-package-cataloger
+[0003]  INFO task completed elapsed=70.88339ms from=syft task=javascript-lock-cataloger
+[0003]  INFO task completed elapsed=2.202316ms from=syft task=lua-rock-cataloger
+[0003]  INFO task completed elapsed=71.227914ms from=syft task=portage-cataloger
+[0003]  INFO task completed elapsed=1.699908ms from=syft task=homebrew-cataloger
+[0003]  INFO task completed elapsed=2.248587ms from=syft task=java-jvm-cataloger
+[0003]  INFO task completed elapsed=2.781493ms from=syft task=java-archive-cataloger
+[0003]  INFO task completed elapsed=19.472541ms from=syft task=php-interpreter-cataloger
+[0003]  INFO task completed elapsed=19.132686ms from=syft task=gguf-cataloger
+[0003]  INFO task completed elapsed=19.695867ms from=syft task=apple-app-bundle-cataloger
+[0003]  INFO task completed elapsed=19.019765ms from=syft task=safetensors-cataloger
+[0003]  INFO task completed elapsed=19.927575ms from=syft task=terraform-lock-cataloger
+[0003]  INFO task completed elapsed=20.733239ms from=syft task=elf-binary-package-cataloger
+[0003]  INFO task completed elapsed=20.826609ms from=syft task=perl-cpan-installed-cataloger
+[0003]  INFO task completed elapsed=20.882899ms from=syft task=pe-binary-package-cataloger
+[0003]  INFO task completed elapsed=20.162479ms from=syft task=conda-meta-cataloger
+[0003]  INFO task completed elapsed=20.733051ms from=syft task=wordpress-plugins-cataloger
+[0003]  INFO task completed elapsed=20.352739ms from=syft task=snap-cataloger
+[0003]  INFO task completed elapsed=22.217408ms from=syft task=linux-kernel-cataloger
+[0003]  INFO task completed elapsed=95.31631ms from=syft task=cargo-auditable-binary-cataloger
+[0003]  INFO task completed elapsed=33.129587ms from=syft task=binary-classifier-cataloger
+[0003]  INFO task completed elapsed=33.962281ms from=syft task=github-action-workflow-usage-cataloger
+[0003]  INFO task completed elapsed=49.265107ms from=syft task=nix-cataloger
+[0003]  INFO task completed elapsed=107.75212ms from=syft task=github-actions-usage-cataloger
+[0003]  INFO task completed elapsed=139.149ms from=syft task=dotnet-deps-binary-cataloger
+[0003]  INFO task completed elapsed=395.297583ms from=syft task=graalvm-native-image-cataloger
+[0004]  INFO task completed elapsed=910.935761ms from=syft task=go-module-binary-cataloger
+[0009]  INFO task completed elapsed=5.851899023s from=syft task=go-module-file-cataloger
+[0009]  INFO task completed elapsed=1.938µs from=syft task=file-content-cataloger
+[0009]  INFO task completed elapsed=4.875792ms from=syft task=file-metadata-cataloger
+[0009]  INFO task completed elapsed=594.669222ms from=syft task=file-executable-cataloger
+[0010]  INFO task completed elapsed=733.92082ms from=syft task=file-digest-cataloger
+[0010]  INFO task completed elapsed=32.879585ms from=syft task=relationships-cataloger
+[0010]  INFO task completed elapsed=14.955121ms from=syft task=unknowns-labeler
+[0010]  INFO task completed elapsed=43.074µs from=syft task=os-feature-detection
+[0010]  INFO gathered packages packages=199 time=9.959962583s
+[0011]  INFO loaded DB status=valid time=11.73677307s
+[0012]  INFO found 23 vulnerability matches across 199 packages
+[0012]  INFO found vulnerability matches time=673.445986ms
+Found 23 actionable CVE finding(s) in ovn-kubernetes-mcp/main.
+NAME               INSTALLED  FIXED-IN  VULNERABILITY  SEVERITY
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6612   Critical
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6612   Critical
+stdlib             go1.26.8   1.26.9    GO-2026-6612   Critical
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6603   High
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6603   High
+stdlib             go1.26.8   1.26.9    GO-2026-6603   High
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6611   High
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6611   High
+stdlib             go1.26.8   1.26.9    GO-2026-6611   High
+stdlib             go1.26.8   1.27.2    GO-2026-6608   High
+stdlib             go1.26.8   1.27.2    GO-2026-6607   High
+golang.org/x/text  v0.40.0    0.41.0    GO-2026-6629   High
+stdlib             go1.26.8   1.27.2    GO-2026-6613   High
+stdlib             go1.26.8   1.27.2    GO-2026-6605   High
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6610   High
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6610   High
+stdlib             go1.26.8   1.26.9    GO-2026-6610   High
+golang.org/x/mod   v0.37.0    0.40.0    GO-2026-6180   High
+golang.org/x/mod   v0.37.0    0.40.0    GO-2026-6179   High
+k8s.io/kubernetes  v1.37.1    -         GO-2025-3547   Low
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6617   Unknown
+golang.org/x/net   v0.57.0    0.60.0    GO-2026-6617   Unknown
+stdlib             go1.26.8   1.26.9    GO-2026-6617   Unknown
+
+--- Fixing CVEs ---
+NOTE: Selecting shared fix threshold v0.40.0 for all grouped CVEs (requested v0.40.0)
+--- Fixing: golang.org/x/mod -> v0.40.0 for GO-2026-6179 GO-2026-6180 ---
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0003]  INFO task completed elapsed=135.922µs from=syft task=environment-cataloger
+[0003]  INFO task completed elapsed=198.898µs from=syft task=perl-cpan-meta-cataloger
+[0003]  INFO task completed elapsed=2.031445ms from=syft task=apk-db-cataloger
+[0003]  INFO task completed elapsed=2.098974ms from=syft task=erlang-otp-application-cataloger
+[0003]  INFO task completed elapsed=115.263µs from=syft task=dotnet-packages-lock-cataloger
+[0003]  INFO task completed elapsed=2.279663ms from=syft task=alpm-db-cataloger
+[0003]  INFO task completed elapsed=162.991µs from=syft task=python-installed-package-cataloger
+[0003]  INFO task completed elapsed=2.414517ms from=syft task=dpkg-db-cataloger
+[0003]  INFO task completed elapsed=2.384215ms from=syft task=conan-cataloger
+[0003]  INFO task completed elapsed=120.256µs from=syft task=lua-rock-cataloger
+[0003]  INFO task completed elapsed=123.473µs from=syft task=perl-cpan-installed-cataloger
+[0003]  INFO task completed elapsed=2.93944ms from=syft task=portage-cataloger
+[0003]  INFO task completed elapsed=3.055636ms from=syft task=python-package-cataloger
+[0003]  INFO task completed elapsed=3.137322ms from=syft task=rpm-db-cataloger
+[0003]  INFO task completed elapsed=3.134917ms from=syft task=swift-package-manager-cataloger
+[0003]  INFO task completed elapsed=3.28237ms from=syft task=r-package-cataloger
+[0003]  INFO task completed elapsed=3.346014ms from=syft task=php-composer-lock-cataloger
+[0003]  INFO task completed elapsed=3.393526ms from=syft task=java-pom-cataloger
+[0003]  INFO task completed elapsed=1.192431ms from=syft task=java-archive-cataloger
+[0003]  INFO task completed elapsed=3.49218ms from=syft task=vcpkg-manifest-cataloger
+[0003]  INFO task completed elapsed=3.582899ms from=syft task=elixir-mix-lock-cataloger
+[0003]  INFO task completed elapsed=3.618436ms from=syft task=ruby-gemspec-cataloger
+[0003]  INFO task completed elapsed=3.755156ms from=syft task=erlang-rebar-lock-cataloger
+[0003]  INFO task completed elapsed=3.777631ms from=syft task=php-pear-serialized-cataloger
+[0003]  INFO task completed elapsed=3.93108ms from=syft task=dart-pubspec-lock-cataloger
+[0003]  INFO task completed elapsed=4.018331ms from=syft task=java-gradle-lockfile-cataloger
+[0003]  INFO task completed elapsed=4.21916ms from=syft task=cocoapods-cataloger
+[0003]  INFO task completed elapsed=4.340046ms from=syft task=haskell-cataloger
+[0003]  INFO task completed elapsed=4.457516ms from=syft task=rpm-archive-cataloger
+[0003]  INFO task completed elapsed=4.500133ms from=syft task=dart-pubspec-cataloger
+[0003]  INFO task completed elapsed=4.775443ms from=syft task=deb-archive-cataloger
+[0003]  INFO task completed elapsed=458.832µs from=syft task=safetensors-cataloger
+[0003]  INFO task completed elapsed=5.690521ms from=syft task=ruby-gemfile-cataloger
+[0003]  INFO task completed elapsed=3.311499ms from=syft task=elf-binary-package-cataloger
+[0003]  INFO task completed elapsed=3.437735ms from=syft task=pe-binary-package-cataloger
+[0003]  INFO task completed elapsed=6.600585ms from=syft task=rust-cargo-lock-cataloger
+[0003]  INFO task completed elapsed=3.432529ms from=syft task=homebrew-cataloger
+[0003]  INFO task completed elapsed=3.764066ms from=syft task=wordpress-plugins-cataloger
+[0003]  INFO task completed elapsed=3.847479ms from=syft task=terraform-lock-cataloger
+[0003]  INFO task completed elapsed=3.732788ms from=syft task=snap-cataloger
+[0003]  INFO task completed elapsed=4.002438ms from=syft task=apple-app-bundle-cataloger
+[0003]  INFO task completed elapsed=4.514838ms from=syft task=java-jvm-cataloger
+[0003]  INFO task completed elapsed=5.077489ms from=syft task=php-interpreter-cataloger
+[0003]  INFO task completed elapsed=4.563498ms from=syft task=gguf-cataloger
+[0003]  INFO task completed elapsed=9.045858ms from=syft task=opam-cataloger
+[0003]  INFO task completed elapsed=9.326329ms from=syft task=cargo-auditable-binary-cataloger
+[0003]  INFO task completed elapsed=10.635217ms from=syft task=swipl-pack-cataloger
+[0003]  INFO task completed elapsed=12.207449ms from=syft task=github-action-workflow-usage-cataloger
+[0003]  INFO task completed elapsed=18.017172ms from=syft task=conda-meta-cataloger
+[0003]  INFO task completed elapsed=23.191653ms from=syft task=javascript-lock-cataloger
+[0003]  INFO task completed elapsed=22.01401ms from=syft task=binary-classifier-cataloger
+[0003]  INFO task completed elapsed=24.643029ms from=syft task=linux-kernel-cataloger
+[0003]  INFO task completed elapsed=46.376167ms from=syft task=nix-cataloger
+[0003]  INFO task completed elapsed=86.409617ms from=syft task=github-actions-usage-cataloger
+[0003]  INFO task completed elapsed=205.716899ms from=syft task=dotnet-deps-binary-cataloger
+[0003]  INFO task completed elapsed=336.37491ms from=syft task=graalvm-native-image-cataloger
+[0004]  INFO task completed elapsed=677.422693ms from=syft task=go-module-binary-cataloger
+[0005]  INFO loaded DB status=valid time=5.249068391s
+[0006]  INFO task completed elapsed=3.100719737s from=syft task=go-module-file-cataloger
+[0006]  INFO task completed elapsed=594ns from=syft task=file-content-cataloger
+[0006]  INFO task completed elapsed=4.546326ms from=syft task=file-metadata-cataloger
+[0006]  INFO task completed elapsed=396.711915ms from=syft task=file-executable-cataloger
+[0006]  INFO task completed elapsed=507.809605ms from=syft task=file-digest-cataloger
+[0007]  INFO task completed elapsed=19.599708ms from=syft task=relationships-cataloger
+[0007]  INFO task completed elapsed=6.542577ms from=syft task=unknowns-labeler
+[0007]  INFO task completed elapsed=17.44µs from=syft task=os-feature-detection
+[0007]  INFO gathered packages packages=229 time=7.045949455s
+[0007]  INFO found 23 vulnerability matches across 229 packages
+[0007]  INFO found vulnerability matches time=523.545769ms
+Updating golang.org/x/mod in go.mod...
+go: upgraded golang.org/x/mod v0.37.0 => v0.40.0
+go: upgraded golang.org/x/net v0.57.0 => v0.58.0
+go: upgraded golang.org/x/text v0.40.0 => v0.41.0
+go: upgraded golang.org/x/tools v0.47.0 => v0.49.0
+Syncing vendor directory in ....
+github.com/ovn-kubernetes/ovn-kubernetes-mcp
+Verifying project build after updating golang.org/x/mod...
+go build -o /home/dfarrell07/ovnk/tmp/fix-go-cves-live/ovn-kubernetes-mcp/_output/ovnk-mcp-server cmd/ovnk-mcp-server/main.go
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0004]  INFO task completed elapsed=133.674µs from=syft task=environment-cataloger
+[0004]  INFO task completed elapsed=142.438µs from=syft task=perl-cpan-meta-cataloger
+[0004]  INFO task completed elapsed=119.628µs from=syft task=php-pear-serialized-cataloger
+[0004]  INFO task completed elapsed=230.19µs from=syft task=cocoapods-cataloger
+[0004]  INFO task completed elapsed=191.571µs from=syft task=portage-cataloger
+[0004]  INFO task completed elapsed=219.623µs from=syft task=apk-db-cataloger
+[0004]  INFO task completed elapsed=379.953µs from=syft task=erlang-otp-application-cataloger
+[0004]  INFO task completed elapsed=136.249µs from=syft task=dotnet-packages-lock-cataloger
+[0004]  INFO task completed elapsed=358.237µs from=syft task=alpm-db-cataloger
+[0004]  INFO task completed elapsed=146.644µs from=syft task=python-installed-package-cataloger
+[0004]  INFO task completed elapsed=400.522µs from=syft task=rpm-db-cataloger
+[0004]  INFO task completed elapsed=420.109µs from=syft task=dart-pubspec-lock-cataloger
+[0004]  INFO task completed elapsed=420.154µs from=syft task=conan-cataloger
+[0004]  INFO task completed elapsed=485.767µs from=syft task=dpkg-db-cataloger
+[0004]  INFO task completed elapsed=563.583µs from=syft task=java-pom-cataloger
+[0004]  INFO task completed elapsed=512.87µs from=syft task=elixir-mix-lock-cataloger
+[0004]  INFO task completed elapsed=560.402µs from=syft task=deb-archive-cataloger
+[0004]  INFO task completed elapsed=583.055µs from=syft task=swipl-pack-cataloger
+[0004]  INFO task completed elapsed=628.151µs from=syft task=rust-cargo-lock-cataloger
+[0004]  INFO task completed elapsed=652.383µs from=syft task=ruby-gemfile-cataloger
+[0004]  INFO task completed elapsed=723.461µs from=syft task=rpm-archive-cataloger
+[0004]  INFO task completed elapsed=708.616µs from=syft task=swift-package-manager-cataloger
+[0004]  INFO task completed elapsed=788.054µs from=syft task=ruby-gemspec-cataloger
+[0004]  INFO task completed elapsed=775.541µs from=syft task=erlang-rebar-lock-cataloger
+[0004]  INFO task completed elapsed=832.37µs from=syft task=r-package-cataloger
+[0004]  INFO task completed elapsed=858.226µs from=syft task=haskell-cataloger
+[0004]  INFO task completed elapsed=964.379µs from=syft task=dart-pubspec-cataloger
+[0004]  INFO task completed elapsed=1.095358ms from=syft task=python-package-cataloger
+[0004]  INFO task completed elapsed=1.051006ms from=syft task=vcpkg-manifest-cataloger
+[0004]  INFO task completed elapsed=1.095825ms from=syft task=php-composer-lock-cataloger
+[0004]  INFO task completed elapsed=355.576µs from=syft task=safetensors-cataloger
+[0004]  INFO task completed elapsed=1.301481ms from=syft task=java-gradle-lockfile-cataloger
+[0004]  INFO task completed elapsed=1.676984ms from=syft task=opam-cataloger
+[0004]  INFO task completed elapsed=1.172966ms from=syft task=terraform-lock-cataloger
+[0004]  INFO task completed elapsed=1.400489ms from=syft task=java-jvm-cataloger
+[0004]  INFO task completed elapsed=11.024162ms from=syft task=gguf-cataloger
+[0004]  INFO task completed elapsed=11.926538ms from=syft task=cargo-auditable-binary-cataloger
+[0004]  INFO task completed elapsed=11.249139ms from=syft task=apple-app-bundle-cataloger
+[0004]  INFO task completed elapsed=11.349764ms from=syft task=wordpress-plugins-cataloger
+[0004]  INFO task completed elapsed=11.737697ms from=syft task=perl-cpan-installed-cataloger
+[0004]  INFO task completed elapsed=11.3272ms from=syft task=conda-meta-cataloger
+[0004]  INFO task completed elapsed=12.11197ms from=syft task=javascript-lock-cataloger
+[0004]  INFO task completed elapsed=11.494782ms from=syft task=homebrew-cataloger
+[0004]  INFO task completed elapsed=11.694125ms from=syft task=snap-cataloger
+[0004]  INFO task completed elapsed=12.185054ms from=syft task=pe-binary-package-cataloger
+[0004]  INFO task completed elapsed=12.766108ms from=syft task=linux-kernel-cataloger
+[0004]  INFO task completed elapsed=13.03244ms from=syft task=php-interpreter-cataloger
+[0004]  INFO task completed elapsed=13.330215ms from=syft task=elf-binary-package-cataloger
+[0004]  INFO task completed elapsed=13.498533ms from=syft task=lua-rock-cataloger
+[0004]  INFO task completed elapsed=16.130372ms from=syft task=java-archive-cataloger
+[0004]  INFO task completed elapsed=21.131049ms from=syft task=github-action-workflow-usage-cataloger
+[0004]  INFO task completed elapsed=33.851615ms from=syft task=binary-classifier-cataloger
+[0004]  INFO task completed elapsed=34.247772ms from=syft task=nix-cataloger
+[0004]  INFO task completed elapsed=84.06421ms from=syft task=github-actions-usage-cataloger
+[0004]  INFO task completed elapsed=218.128671ms from=syft task=dotnet-deps-binary-cataloger
+[0005]  INFO task completed elapsed=353.262324ms from=syft task=graalvm-native-image-cataloger
+[0005]  INFO task completed elapsed=812.001023ms from=syft task=go-module-binary-cataloger
+[0005]  INFO loaded DB status=valid time=5.839143261s
+[0006]  INFO task completed elapsed=2.17027397s from=syft task=go-module-file-cataloger
+[0006]  INFO task completed elapsed=658ns from=syft task=file-content-cataloger
+[0006]  INFO task completed elapsed=2.914263ms from=syft task=file-metadata-cataloger
+[0007]  INFO task completed elapsed=382.628679ms from=syft task=file-executable-cataloger
+[0007]  INFO task completed elapsed=520.915013ms from=syft task=file-digest-cataloger
+[0007]  INFO task completed elapsed=28.9329ms from=syft task=relationships-cataloger
+[0007]  INFO task completed elapsed=5.88337ms from=syft task=unknowns-labeler
+[0007]  INFO task completed elapsed=15.256µs from=syft task=os-feature-detection
+[0007]  INFO gathered packages packages=229 time=7.434241042s
+[0007]  INFO found 20 vulnerability matches across 229 packages
+[0007]  INFO found vulnerability matches time=404.601207ms
+[fix-main-cves-2026-10-15 cac345b] Bump x/mod for CVEs
+ 29 files changed, 858 insertions(+), 2081 deletions(-)
+ delete mode 100644 vendor/golang.org/x/tools/go/types/typeutil/callee.go
+ delete mode 100644 vendor/golang.org/x/tools/go/types/typeutil/imports.go
+ delete mode 100644 vendor/golang.org/x/tools/go/types/typeutil/map.go
+ delete mode 100644 vendor/golang.org/x/tools/go/types/typeutil/methodsetcache.go
+ delete mode 100644 vendor/golang.org/x/tools/go/types/typeutil/ui.go
+ create mode 100644 vendor/golang.org/x/tools/internal/moremaps/maps.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/common.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/coretype.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/free.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/normalize.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/termlist.go
+ delete mode 100644 vendor/golang.org/x/tools/internal/typeparams/typeterm.go
+ create mode 100644 vendor/golang.org/x/tools/internal/typesinternal/assignedaddress.go
+FIXED: golang.org/x/mod v0.40.0 for GO-2026-6179 GO-2026-6180
+NOTE: Selecting shared fix threshold v0.60.0 for all grouped CVEs (requested v0.60.0)
+--- Fixing: golang.org/x/net -> v0.60.0 for GO-2026-6603 GO-2026-6610 GO-2026-6611 GO-2026-6612 GO-2026-6617 ---
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0002]  INFO task completed elapsed=740.397µs from=syft task=environment-cataloger
+[0002]  INFO task completed elapsed=757.538µs from=syft task=perl-cpan-meta-cataloger
+[0002]  INFO task completed elapsed=522.746µs from=syft task=ruby-gemfile-cataloger
+[0002]  INFO task completed elapsed=433.209µs from=syft task=dotnet-packages-lock-cataloger
+[0002]  INFO task completed elapsed=2.452968ms from=syft task=elixir-mix-lock-cataloger
+[0002]  INFO task completed elapsed=3.568726ms from=syft task=portage-cataloger
+[0002]  INFO task completed elapsed=188.528µs from=syft task=java-archive-cataloger
+[0002]  INFO task completed elapsed=944.97µs from=syft task=python-installed-package-cataloger
+[0002]  INFO task completed elapsed=2.562838ms from=syft task=python-package-cataloger
+[0002]  INFO task completed elapsed=3.200558ms from=syft task=erlang-rebar-lock-cataloger
+[0002]  INFO task completed elapsed=3.347951ms from=syft task=erlang-otp-application-cataloger
+[0002]  INFO task completed elapsed=3.559723ms from=syft task=haskell-cataloger
+[0002]  INFO task completed elapsed=12.483693ms from=syft task=swift-package-manager-cataloger
+[0002]  INFO task completed elapsed=13.093622ms from=syft task=conan-cataloger
+[0002]  INFO task completed elapsed=12.718466ms from=syft task=javascript-lock-cataloger
+[0002]  INFO task completed elapsed=12.789703ms from=syft task=swipl-pack-cataloger
+[0002]  INFO task completed elapsed=13.167138ms from=syft task=rust-cargo-lock-cataloger
+[0002]  INFO task completed elapsed=13.000579ms from=syft task=php-pear-serialized-cataloger
+[0002]  INFO task completed elapsed=13.934603ms from=syft task=apk-db-cataloger
+[0002]  INFO task completed elapsed=13.645597ms from=syft task=ruby-gemspec-cataloger
+[0002]  INFO task completed elapsed=14.12172ms from=syft task=cargo-auditable-binary-cataloger
+[0002]  INFO task completed elapsed=16.177642ms from=syft task=java-gradle-lockfile-cataloger
+[0002]  INFO task completed elapsed=20.0033ms from=syft task=java-pom-cataloger
+[0002]  INFO task completed elapsed=20.106279ms from=syft task=php-composer-lock-cataloger
+[0002]  INFO task completed elapsed=20.676404ms from=syft task=vcpkg-manifest-cataloger
+[0002]  INFO task completed elapsed=21.049809ms from=syft task=alpm-db-cataloger
+[0002]  INFO task completed elapsed=21.059075ms from=syft task=dpkg-db-cataloger
+[0002]  INFO task completed elapsed=20.610614ms from=syft task=cocoapods-cataloger
+[0002]  INFO task completed elapsed=21.106162ms from=syft task=rpm-archive-cataloger
+[0002]  INFO task completed elapsed=21.1286ms from=syft task=r-package-cataloger
+[0002]  INFO task completed elapsed=20.98227ms from=syft task=dart-pubspec-cataloger
+[0002]  INFO task completed elapsed=377.126µs from=syft task=safetensors-cataloger
+[0002]  INFO task completed elapsed=7.515702ms from=syft task=wordpress-plugins-cataloger
+[0002]  INFO task completed elapsed=7.4416ms from=syft task=terraform-lock-cataloger
+[0002]  INFO task completed elapsed=8.050803ms from=syft task=java-jvm-cataloger
+[0002]  INFO task completed elapsed=987.839µs from=syft task=conda-meta-cataloger
+[0002]  INFO task completed elapsed=989.534µs from=syft task=snap-cataloger
+[0002]  INFO task completed elapsed=1.050678ms from=syft task=gguf-cataloger
+[0002]  INFO task completed elapsed=8.919681ms from=syft task=php-interpreter-cataloger
+[0002]  INFO task completed elapsed=9.34938ms from=syft task=linux-kernel-cataloger
+[0002]  INFO task completed elapsed=10.75719ms from=syft task=github-action-workflow-usage-cataloger
+[0002]  INFO task completed elapsed=20.830711ms from=syft task=perl-cpan-installed-cataloger
+[0002]  INFO task completed elapsed=21.238183ms from=syft task=lua-rock-cataloger
+[0002]  INFO task completed elapsed=25.193074ms from=syft task=deb-archive-cataloger
+[0002]  INFO task completed elapsed=8.518473ms from=syft task=apple-app-bundle-cataloger
+[0002]  INFO task completed elapsed=9.052105ms from=syft task=homebrew-cataloger
+[0002]  INFO task completed elapsed=22.937005ms from=syft task=elf-binary-package-cataloger
+[0002]  INFO task completed elapsed=13.871582ms from=syft task=pe-binary-package-cataloger
+[0002]  INFO task completed elapsed=27.729798ms from=syft task=dart-pubspec-lock-cataloger
+[0002]  INFO task completed elapsed=28.087795ms from=syft task=rpm-db-cataloger
+[0002]  INFO task completed elapsed=28.628811ms from=syft task=opam-cataloger
+[0002]  INFO task completed elapsed=37.055254ms from=syft task=binary-classifier-cataloger
+[0002]  INFO task completed elapsed=42.485107ms from=syft task=nix-cataloger
+[0002]  INFO task completed elapsed=58.665477ms from=syft task=github-actions-usage-cataloger
+[0003]  INFO task completed elapsed=230.422399ms from=syft task=dotnet-deps-binary-cataloger
+[0003]  INFO task completed elapsed=271.489885ms from=syft task=graalvm-native-image-cataloger
+[0003]  INFO task completed elapsed=847.948648ms from=syft task=go-module-binary-cataloger
+[0005]  INFO task completed elapsed=3.023014034s from=syft task=go-module-file-cataloger
+[0005]  INFO task completed elapsed=854ns from=syft task=file-content-cataloger
+[0005]  INFO task completed elapsed=6.895274ms from=syft task=file-metadata-cataloger
+[0006]  INFO task completed elapsed=559.060523ms from=syft task=file-executable-cataloger
+[0006]  INFO task completed elapsed=693.95353ms from=syft task=file-digest-cataloger
+[0006]  INFO task completed elapsed=27.236212ms from=syft task=relationships-cataloger
+[0006]  INFO task completed elapsed=9.303337ms from=syft task=unknowns-labeler
+[0006]  INFO task completed elapsed=31.62µs from=syft task=os-feature-detection
+[0006]  INFO loaded DB status=valid time=6.560510428s
+[0006]  INFO gathered packages packages=229 time=6.64108517s
+[0007]  INFO found 20 vulnerability matches across 229 packages
+[0007]  INFO found vulnerability matches time=460.97554ms
+Updating golang.org/x/net in go.mod...
+go: upgraded golang.org/x/mod v0.40.0 => v0.41.0
+go: upgraded golang.org/x/net v0.58.0 => v0.60.0
+go: upgraded golang.org/x/sync v0.22.0 => v0.23.0
+go: upgraded golang.org/x/term v0.45.0 => v0.46.0
+go: upgraded golang.org/x/text v0.41.0 => v0.42.0
+Syncing vendor directory in ....
+github.com/ovn-kubernetes/ovn-kubernetes-mcp
+Verifying project build after updating golang.org/x/net...
+go build -o /home/dfarrell07/ovnk/tmp/fix-go-cves-live/ovn-kubernetes-mcp/_output/ovnk-mcp-server cmd/ovnk-mcp-server/main.go
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0006]  INFO task completed elapsed=7.103435ms from=syft task=environment-cataloger
+[0006]  INFO task completed elapsed=234.644µs from=syft task=perl-cpan-meta-cataloger
+[0006]  INFO task completed elapsed=365.354µs from=syft task=deb-archive-cataloger
+[0006]  INFO task completed elapsed=121.041µs from=syft task=dotnet-packages-lock-cataloger
+[0006]  INFO task completed elapsed=318.728µs from=syft task=dart-pubspec-cataloger
+[0006]  INFO task completed elapsed=708.71µs from=syft task=alpm-db-cataloger
+[0006]  INFO task completed elapsed=196.819µs from=syft task=python-installed-package-cataloger
+[0006]  INFO task completed elapsed=1.443742ms from=syft task=java-gradle-lockfile-cataloger
+[0006]  INFO task completed elapsed=1.336774ms from=syft task=opam-cataloger
+[0006]  INFO task completed elapsed=119.161µs from=syft task=lua-rock-cataloger
+[0006]  INFO task completed elapsed=1.550856ms from=syft task=ruby-gemspec-cataloger
+[0006]  INFO task completed elapsed=1.796733ms from=syft task=elixir-mix-lock-cataloger
+[0006]  INFO task completed elapsed=1.925581ms from=syft task=erlang-rebar-lock-cataloger
+[0006]  INFO task completed elapsed=2.052109ms from=syft task=apk-db-cataloger
+[0006]  INFO task completed elapsed=2.200099ms from=syft task=erlang-otp-application-cataloger
+[0006]  INFO task completed elapsed=2.339071ms from=syft task=dpkg-db-cataloger
+[0006]  INFO task completed elapsed=2.471437ms from=syft task=haskell-cataloger
+[0006]  INFO task completed elapsed=2.618027ms from=syft task=portage-cataloger
+[0006]  INFO task completed elapsed=2.880186ms from=syft task=rpm-db-cataloger
+[0006]  INFO task completed elapsed=2.998969ms from=syft task=rpm-archive-cataloger
+[0006]  INFO task completed elapsed=4.952826ms from=syft task=python-package-cataloger
+[0006]  INFO task completed elapsed=5.096653ms from=syft task=rust-cargo-lock-cataloger
+[0006]  INFO task completed elapsed=5.159206ms from=syft task=java-pom-cataloger
+[0006]  INFO task completed elapsed=5.516605ms from=syft task=php-pear-serialized-cataloger
+[0006]  INFO task completed elapsed=5.495333ms from=syft task=ruby-gemfile-cataloger
+[0006]  INFO task completed elapsed=5.674944ms from=syft task=php-composer-lock-cataloger
+[0006]  INFO task completed elapsed=5.659426ms from=syft task=cocoapods-cataloger
+[0006]  INFO task completed elapsed=5.754242ms from=syft task=swipl-pack-cataloger
+[0006]  INFO task completed elapsed=5.792551ms from=syft task=javascript-lock-cataloger
+[0006]  INFO task completed elapsed=6.036341ms from=syft task=conan-cataloger
+[0006]  INFO task completed elapsed=6.049351ms from=syft task=dart-pubspec-lock-cataloger
+[0006]  INFO task completed elapsed=6.170077ms from=syft task=r-package-cataloger
+[0006]  INFO task completed elapsed=6.16493ms from=syft task=vcpkg-manifest-cataloger
+[0006]  INFO task completed elapsed=5.821737ms from=syft task=java-archive-cataloger
+[0006]  INFO task completed elapsed=6.320638ms from=syft task=swift-package-manager-cataloger
+[0006]  INFO task completed elapsed=787.949µs from=syft task=safetensors-cataloger
+[0006]  INFO task completed elapsed=6.152966ms from=syft task=php-interpreter-cataloger
+[0006]  INFO task completed elapsed=6.29491ms from=syft task=wordpress-plugins-cataloger
+[0006]  INFO task completed elapsed=6.336435ms from=syft task=terraform-lock-cataloger
+[0006]  INFO task completed elapsed=4.430157ms from=syft task=homebrew-cataloger
+[0006]  INFO task completed elapsed=4.449178ms from=syft task=apple-app-bundle-cataloger
+[0006]  INFO task completed elapsed=4.763565ms from=syft task=conda-meta-cataloger
+[0006]  INFO task completed elapsed=4.597891ms from=syft task=gguf-cataloger
+[0006]  INFO task completed elapsed=4.654297ms from=syft task=snap-cataloger
+[0006]  INFO task completed elapsed=9.03935ms from=syft task=linux-kernel-cataloger
+[0006]  INFO task completed elapsed=9.859663ms from=syft task=pe-binary-package-cataloger
+[0006]  INFO task completed elapsed=14.057745ms from=syft task=perl-cpan-installed-cataloger
+[0006]  INFO task completed elapsed=13.406429ms from=syft task=java-jvm-cataloger
+[0006]  INFO task completed elapsed=17.280191ms from=syft task=github-action-workflow-usage-cataloger
+[0006]  INFO task completed elapsed=18.039113ms from=syft task=binary-classifier-cataloger
+[0006]  INFO task completed elapsed=23.21096ms from=syft task=nix-cataloger
+[0006]  INFO task completed elapsed=29.712405ms from=syft task=cargo-auditable-binary-cataloger
+[0006]  INFO task completed elapsed=28.224397ms from=syft task=elf-binary-package-cataloger
+[0006]  INFO task completed elapsed=97.853112ms from=syft task=github-actions-usage-cataloger
+[0006]  INFO task completed elapsed=332.344825ms from=syft task=dotnet-deps-binary-cataloger
+[0006]  INFO task completed elapsed=429.833306ms from=syft task=graalvm-native-image-cataloger
+[0007]  INFO task completed elapsed=780.63123ms from=syft task=go-module-binary-cataloger
+[0008]  INFO loaded DB status=valid time=8.385115599s
+[0009]  INFO task completed elapsed=3.492343635s from=syft task=go-module-file-cataloger
+[0009]  INFO task completed elapsed=819ns from=syft task=file-content-cataloger
+[0009]  INFO task completed elapsed=7.286613ms from=syft task=file-metadata-cataloger
+[0010]  INFO task completed elapsed=328.288358ms from=syft task=file-executable-cataloger
+[0010]  INFO task completed elapsed=465.298864ms from=syft task=file-digest-cataloger
+[0010]  INFO task completed elapsed=38.687655ms from=syft task=relationships-cataloger
+[0010]  INFO task completed elapsed=6.865715ms from=syft task=unknowns-labeler
+[0010]  INFO task completed elapsed=14.035µs from=syft task=os-feature-detection
+[0010]  INFO gathered packages packages=229 time=10.247152548s
+[0010]  INFO found 10 vulnerability matches across 229 packages
+[0010]  INFO found vulnerability matches time=599.808552ms
+[fix-main-cves-2026-10-15 1855323] Bump x/net for CVEs
+ 26 files changed, 2776 insertions(+), 2134 deletions(-)
+ create mode 100644 vendor/golang.org/x/net/internal/httpcommon/README.md
+ create mode 100644 vendor/golang.org/x/net/internal/httpcommon/gzip.go
+FIXED: golang.org/x/net v0.60.0 for GO-2026-6603 GO-2026-6610 GO-2026-6611 GO-2026-6612 GO-2026-6617
+FIXED: golang.org/x/text v0.42.0 for GO-2026-6629
+NOTE: current Grype evidence confirms these findings were fixed by a prior dependency update
+--- Ignoring: GO-2025-3547 (k8s.io/kubernetes) [Low] ---
+[fix-main-cves-2026-10-15 3649a5e] Ignore k8s.io/kubernetes CVEs (no fix available)
+ 1 file changed, 8 insertions(+)
+ create mode 100644 .grype.yaml
+IGNORED: GO-2025-3547 (k8s.io/kubernetes) — No fix available for k8s.io/kubernetes.
+--- Fixing stdlib: go 1.27.2 for GO-2026-6603 GO-2026-6605 GO-2026-6607 GO-2026-6608 GO-2026-6610 GO-2026-6611 GO-2026-6612 GO-2026-6613 GO-2026-6617 ---
+NOTE: build image Go version unknown; limiting toolchain edits to same-minor patches
+Setting toolchain directive to go1.26.9...
+[fix-main-cves-2026-10-15 1f1245b] Bump Go to 1.26.9 for stdlib CVEs
+ 1 file changed, 2 insertions(+)
+FIXED: stdlib go 1.26.9 for GO-2026-6603 GO-2026-6605 GO-2026-6607 GO-2026-6608 GO-2026-6610 GO-2026-6611 GO-2026-6612 GO-2026-6613 GO-2026-6617
+
+Running tests...
+go test -v $(go list ./... | grep -v test/)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/cmd/ovnk-mcp-server	[no test files]
+=== RUN   TestValidateConntrackCommand
+=== RUN   TestValidateConntrackCommand/empty_string_with_CLI_available
+=== RUN   TestValidateConntrackCommand/empty_string_without_CLI
+=== RUN   TestValidateConntrackCommand/numeric_string_with_CLI_available
+=== RUN   TestValidateConntrackCommand/numeric_string_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_--dump_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_--dump_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_--stats_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_--stats_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_--count_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_--count_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_-L_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_-L_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_-S_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_-S_without_CLI
+=== RUN   TestValidateConntrackCommand/valid_command_-C_with_CLI_available
+=== RUN   TestValidateConntrackCommand/valid_command_-C_without_CLI
+=== RUN   TestValidateConntrackCommand/invalid_command_with_CLI_available
+=== RUN   TestValidateConntrackCommand/invalid_command_without_CLI
+=== RUN   TestValidateConntrackCommand/invalid_command_-D_with_CLI_available
+=== RUN   TestValidateConntrackCommand/lowercase_-l_with_CLI_available
+=== RUN   TestValidateConntrackCommand/command_with_spaces
+--- PASS: TestValidateConntrackCommand (0.00s)
+    --- PASS: TestValidateConntrackCommand/empty_string_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/empty_string_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/numeric_string_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/numeric_string_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--dump_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--dump_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--stats_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--stats_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--count_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_--count_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-L_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-L_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-S_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-S_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-C_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/valid_command_-C_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/invalid_command_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/invalid_command_without_CLI (0.00s)
+    --- PASS: TestValidateConntrackCommand/invalid_command_-D_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/lowercase_-l_with_CLI_available (0.00s)
+    --- PASS: TestValidateConntrackCommand/command_with_spaces (0.00s)
+=== RUN   TestValidateIPCommand
+=== RUN   TestValidateIPCommand/empty_string
+=== RUN   TestValidateIPCommand/numeric_string
+=== RUN   TestValidateIPCommand/valid_command_-_address_show
+=== RUN   TestValidateIPCommand/valid_command_-_link_show
+=== RUN   TestValidateIPCommand/valid_command_-_neighbour_show
+=== RUN   TestValidateIPCommand/valid_command_-_netns_show
+=== RUN   TestValidateIPCommand/valid_command_-_route_show
+=== RUN   TestValidateIPCommand/valid_command_-_rule_show
+=== RUN   TestValidateIPCommand/valid_command_-_vrf_show
+=== RUN   TestValidateIPCommand/valid_command_-_addr_show
+=== RUN   TestValidateIPCommand/invalid_command_-_neighbor_show
+=== RUN   TestValidateIPCommand/invalid_command_-_address_add
+=== RUN   TestValidateIPCommand/invalid_command_-_link_set
+=== RUN   TestValidateIPCommand/invalid_command_-_route_add
+=== RUN   TestValidateIPCommand/invalid_command_-_just_address
+=== RUN   TestValidateIPCommand/invalid_command_-_uppercase
+=== RUN   TestValidateIPCommand/valid_command_-_address_show_with_extra_spaces
+=== RUN   TestValidateIPCommand/valid_command_-_with_trailing_space
+=== RUN   TestValidateIPCommand/valid_command_-_abbreviated_with_spaces
+=== RUN   TestValidateIPCommand/invalid_command_-_l_s_(can_set_link)
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_state_show
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_policy_show
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_state_list
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_policy_list
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_state_list_with_abbreviated_list
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_policy_list_with_abbreviated_list
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_state_get
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_policy_get
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_state_add
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_policy_add
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_state_delete
+=== RUN   TestValidateIPCommand/invalid_command_-_xfrm_policy_delete
+=== RUN   TestValidateIPCommand/invalid_command_-_just_xfrm_state
+=== RUN   TestValidateIPCommand/invalid_command_-_just_xfrm_policy
+=== RUN   TestValidateIPCommand/invalid_command_-_just_xfrm
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_state_list_with_trailing_spaces
+=== RUN   TestValidateIPCommand/valid_command_-_xfrm_policy_list_with_extra_spaces
+=== RUN   TestValidateIPCommand/invalid_command_-_address_list
+=== RUN   TestValidateIPCommand/invalid_command_-_link_list
+=== RUN   TestValidateIPCommand/invalid_command_-_route_list
+=== RUN   TestValidateIPCommand/invalid_command_-_neighbour_list
+--- PASS: TestValidateIPCommand (0.00s)
+    --- PASS: TestValidateIPCommand/empty_string (0.00s)
+    --- PASS: TestValidateIPCommand/numeric_string (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_address_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_link_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_neighbour_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_netns_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_route_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_rule_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_vrf_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_addr_show (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_neighbor_show (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_address_add (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_link_set (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_route_add (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_just_address (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_uppercase (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_address_show_with_extra_spaces (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_with_trailing_space (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_abbreviated_with_spaces (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_l_s_(can_set_link) (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_state_show (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_policy_show (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_state_list (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_policy_list (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_state_list_with_abbreviated_list (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_policy_list_with_abbreviated_list (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_state_get (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_policy_get (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_state_add (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_policy_add (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_state_delete (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_xfrm_policy_delete (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_just_xfrm_state (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_just_xfrm_policy (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_just_xfrm (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_state_list_with_trailing_spaces (0.00s)
+    --- PASS: TestValidateIPCommand/valid_command_-_xfrm_policy_list_with_extra_spaces (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_address_list (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_link_list (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_route_list (0.00s)
+    --- PASS: TestValidateIPCommand/invalid_command_-_neighbour_list (0.00s)
+=== RUN   TestValidateTableName
+=== RUN   TestValidateTableName/empty_string
+=== RUN   TestValidateTableName/numeric_string
+=== RUN   TestValidateTableName/valid_table_-_filter
+=== RUN   TestValidateTableName/valid_table_-_nat
+=== RUN   TestValidateTableName/valid_table_-_mangle
+=== RUN   TestValidateTableName/valid_table_-_raw
+=== RUN   TestValidateTableName/valid_table_-_security
+=== RUN   TestValidateTableName/invalid_table_-_random
+=== RUN   TestValidateTableName/invalid_table_-_FILTER_uppercase
+=== RUN   TestValidateTableName/invalid_table_-_with_spaces
+=== RUN   TestValidateTableName/invalid_table_-_custom
+--- PASS: TestValidateTableName (0.00s)
+    --- PASS: TestValidateTableName/empty_string (0.00s)
+    --- PASS: TestValidateTableName/numeric_string (0.00s)
+    --- PASS: TestValidateTableName/valid_table_-_filter (0.00s)
+    --- PASS: TestValidateTableName/valid_table_-_nat (0.00s)
+    --- PASS: TestValidateTableName/valid_table_-_mangle (0.00s)
+    --- PASS: TestValidateTableName/valid_table_-_raw (0.00s)
+    --- PASS: TestValidateTableName/valid_table_-_security (0.00s)
+    --- PASS: TestValidateTableName/invalid_table_-_random (0.00s)
+    --- PASS: TestValidateTableName/invalid_table_-_FILTER_uppercase (0.00s)
+    --- PASS: TestValidateTableName/invalid_table_-_with_spaces (0.00s)
+    --- PASS: TestValidateTableName/invalid_table_-_custom (0.00s)
+=== RUN   TestValidateIptablesCommand
+=== RUN   TestValidateIptablesCommand/empty_string
+=== RUN   TestValidateIptablesCommand/numeric_string
+=== RUN   TestValidateIptablesCommand/valid_command_-_list
+=== RUN   TestValidateIptablesCommand/valid_command_-_list_rules
+=== RUN   TestValidateIptablesCommand/invalid_command_-_append
+=== RUN   TestValidateIptablesCommand/invalid_command_-_delete
+=== RUN   TestValidateIptablesCommand/invalid_command_-_insert
+=== RUN   TestValidateIptablesCommand/invalid_command_-_flush
+=== RUN   TestValidateIptablesCommand/invalid_command_-_lowercase_l
+=== RUN   TestValidateIptablesCommand/invalid_command_-_with_spaces
+=== RUN   TestValidateIptablesCommand/invalid_command_-_random
+--- PASS: TestValidateIptablesCommand (0.00s)
+    --- PASS: TestValidateIptablesCommand/empty_string (0.00s)
+    --- PASS: TestValidateIptablesCommand/numeric_string (0.00s)
+    --- PASS: TestValidateIptablesCommand/valid_command_-_list (0.00s)
+    --- PASS: TestValidateIptablesCommand/valid_command_-_list_rules (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_append (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_delete (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_insert (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_flush (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_lowercase_l (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_with_spaces (0.00s)
+    --- PASS: TestValidateIptablesCommand/invalid_command_-_random (0.00s)
+=== RUN   TestIptablesCommand
+=== RUN   TestIptablesCommand/empty_filter_parameters
+=== RUN   TestIptablesCommand/ipv6_flag_--ipv6
+=== RUN   TestIptablesCommand/ipv6_short_flag_-6
+=== RUN   TestIptablesCommand/ipv6_flag_with_other_parameters
+=== RUN   TestIptablesCommand/ipv6_short_flag_with_other_parameters
+=== RUN   TestIptablesCommand/ipv4_parameters_only
+=== RUN   TestIptablesCommand/parameters_with_number_6_but_not_ipv6_flag
+=== RUN   TestIptablesCommand/flag_containing_both_-_and_6
+=== RUN   TestIptablesCommand/flag_containing_both_-_and_6_in_middle
+=== RUN   TestIptablesCommand/multiple_flags_with_ipv6_at_end
+=== RUN   TestIptablesCommand/multiple_flags_with_-6_at_beginning
+=== RUN   TestIptablesCommand/protocol_number_without_dash
+=== RUN   TestIptablesCommand/dash_without_6
+=== RUN   TestIptablesCommand/number_6_without_dash
+=== RUN   TestIptablesCommand/chain_name_with_6
+=== RUN   TestIptablesCommand/ipv6_address_in_parameter
+=== RUN   TestIptablesCommand/combined_short_flags_with_6
+=== RUN   TestIptablesCommand/whitespace_variations_with_ipv6
+=== RUN   TestIptablesCommand/whitespace_variations_without_ipv6
+--- PASS: TestIptablesCommand (0.00s)
+    --- PASS: TestIptablesCommand/empty_filter_parameters (0.00s)
+    --- PASS: TestIptablesCommand/ipv6_flag_--ipv6 (0.00s)
+    --- PASS: TestIptablesCommand/ipv6_short_flag_-6 (0.00s)
+    --- PASS: TestIptablesCommand/ipv6_flag_with_other_parameters (0.00s)
+    --- PASS: TestIptablesCommand/ipv6_short_flag_with_other_parameters (0.00s)
+    --- PASS: TestIptablesCommand/ipv4_parameters_only (0.00s)
+    --- PASS: TestIptablesCommand/parameters_with_number_6_but_not_ipv6_flag (0.00s)
+    --- PASS: TestIptablesCommand/flag_containing_both_-_and_6 (0.00s)
+    --- PASS: TestIptablesCommand/flag_containing_both_-_and_6_in_middle (0.00s)
+    --- PASS: TestIptablesCommand/multiple_flags_with_ipv6_at_end (0.00s)
+    --- PASS: TestIptablesCommand/multiple_flags_with_-6_at_beginning (0.00s)
+    --- PASS: TestIptablesCommand/protocol_number_without_dash (0.00s)
+    --- PASS: TestIptablesCommand/dash_without_6 (0.00s)
+    --- PASS: TestIptablesCommand/number_6_without_dash (0.00s)
+    --- PASS: TestIptablesCommand/chain_name_with_6 (0.00s)
+    --- PASS: TestIptablesCommand/ipv6_address_in_parameter (0.00s)
+    --- PASS: TestIptablesCommand/combined_short_flags_with_6 (0.00s)
+    --- PASS: TestIptablesCommand/whitespace_variations_with_ipv6 (0.00s)
+    --- PASS: TestIptablesCommand/whitespace_variations_without_ipv6 (0.00s)
+=== RUN   TestValidateNFTCommand
+=== RUN   TestValidateNFTCommand/empty_string
+=== RUN   TestValidateNFTCommand/numeric_string
+=== RUN   TestValidateNFTCommand/valid_command_-_list_ruleset
+=== RUN   TestValidateNFTCommand/valid_command_-_list_tables
+=== RUN   TestValidateNFTCommand/valid_command_-_list_chains
+=== RUN   TestValidateNFTCommand/valid_command_-_list_sets
+=== RUN   TestValidateNFTCommand/valid_command_-_list_maps
+=== RUN   TestValidateNFTCommand/valid_command_-_list_flowtables
+=== RUN   TestValidateNFTCommand/invalid_command_-_add
+=== RUN   TestValidateNFTCommand/invalid_command_-_delete
+=== RUN   TestValidateNFTCommand/invalid_command_-_flush
+=== RUN   TestValidateNFTCommand/invalid_command_-_list_only
+=== RUN   TestValidateNFTCommand/invalid_command_-_extra_spaces
+=== RUN   TestValidateNFTCommand/invalid_command_-_uppercase
+--- PASS: TestValidateNFTCommand (0.00s)
+    --- PASS: TestValidateNFTCommand/empty_string (0.00s)
+    --- PASS: TestValidateNFTCommand/numeric_string (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_ruleset (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_tables (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_chains (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_sets (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_maps (0.00s)
+    --- PASS: TestValidateNFTCommand/valid_command_-_list_flowtables (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_add (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_delete (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_flush (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_list_only (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_extra_spaces (0.00s)
+    --- PASS: TestValidateNFTCommand/invalid_command_-_uppercase (0.00s)
+=== RUN   TestValidateNFTAddressFamily
+=== RUN   TestValidateNFTAddressFamily/empty_string
+=== RUN   TestValidateNFTAddressFamily/numeric_string
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_ip
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_ip6
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_inet
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_arp
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_bridge
+=== RUN   TestValidateNFTAddressFamily/valid_family_-_netdev
+=== RUN   TestValidateNFTAddressFamily/invalid_family_-_ipv4
+=== RUN   TestValidateNFTAddressFamily/invalid_family_-_ipv6
+=== RUN   TestValidateNFTAddressFamily/invalid_family_-_uppercase
+=== RUN   TestValidateNFTAddressFamily/invalid_family_-_with_spaces
+=== RUN   TestValidateNFTAddressFamily/invalid_family_-_random
+--- PASS: TestValidateNFTAddressFamily (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/empty_string (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/numeric_string (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_ip (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_ip6 (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_inet (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_arp (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_bridge (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/valid_family_-_netdev (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/invalid_family_-_ipv4 (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/invalid_family_-_ipv6 (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/invalid_family_-_uppercase (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/invalid_family_-_with_spaces (0.00s)
+    --- PASS: TestValidateNFTAddressFamily/invalid_family_-_random (0.00s)
+=== RUN   TestFilterWarnings
+=== RUN   TestFilterWarnings/empty_string
+=== RUN   TestFilterWarnings/single_line_without_warning
+=== RUN   TestFilterWarnings/single_line_with_Warning_at_start
+=== RUN   TestFilterWarnings/single_line_with_Warning_in_middle
+=== RUN   TestFilterWarnings/single_line_with_lowercase_warning
+=== RUN   TestFilterWarnings/multiple_lines_without_warnings
+=== RUN   TestFilterWarnings/multiple_lines_with_one_warning
+=== RUN   TestFilterWarnings/multiple_lines_with_multiple_warnings
+=== RUN   TestFilterWarnings/line_with_Warning_substring
+=== RUN   TestFilterWarnings/empty_lines_mixed_with_warnings
+=== RUN   TestFilterWarnings/warning_with_special_characters
+=== RUN   TestFilterWarnings/case_sensitive_-_warning_vs_Warning_vs_WARNING
+--- PASS: TestFilterWarnings (0.00s)
+    --- PASS: TestFilterWarnings/empty_string (0.00s)
+    --- PASS: TestFilterWarnings/single_line_without_warning (0.00s)
+    --- PASS: TestFilterWarnings/single_line_with_Warning_at_start (0.00s)
+    --- PASS: TestFilterWarnings/single_line_with_Warning_in_middle (0.00s)
+    --- PASS: TestFilterWarnings/single_line_with_lowercase_warning (0.00s)
+    --- PASS: TestFilterWarnings/multiple_lines_without_warnings (0.00s)
+    --- PASS: TestFilterWarnings/multiple_lines_with_one_warning (0.00s)
+    --- PASS: TestFilterWarnings/multiple_lines_with_multiple_warnings (0.00s)
+    --- PASS: TestFilterWarnings/line_with_Warning_substring (0.00s)
+    --- PASS: TestFilterWarnings/empty_lines_mixed_with_warnings (0.00s)
+    --- PASS: TestFilterWarnings/warning_with_special_characters (0.00s)
+    --- PASS: TestFilterWarnings/case_sensitive_-_warning_vs_Warning_vs_WARNING (0.00s)
+=== RUN   TestSplitConntrackSummary
+=== RUN   TestSplitConntrackSummary/empty_string
+=== RUN   TestSplitConntrackSummary/conntrack_dump_summary
+=== RUN   TestSplitConntrackSummary/conntrack_dump_summary_with_other_stderr
+=== RUN   TestSplitConntrackSummary/unrelated_stderr_preserved
+=== RUN   TestSplitConntrackSummary/partial_match_not_treated_as_summary
+=== RUN   TestSplitConntrackSummary/non_conntrack-tools_package_not_treated_as_summary
+--- PASS: TestSplitConntrackSummary (0.00s)
+    --- PASS: TestSplitConntrackSummary/empty_string (0.00s)
+    --- PASS: TestSplitConntrackSummary/conntrack_dump_summary (0.00s)
+    --- PASS: TestSplitConntrackSummary/conntrack_dump_summary_with_other_stderr (0.00s)
+    --- PASS: TestSplitConntrackSummary/unrelated_stderr_preserved (0.00s)
+    --- PASS: TestSplitConntrackSummary/partial_match_not_treated_as_summary (0.00s)
+    --- PASS: TestSplitConntrackSummary/non_conntrack-tools_package_not_treated_as_summary (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/kernel/mcp	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/kernel/types	[no test files]
+=== RUN   TestGetPodLogs
+--- PASS: TestGetPodLogs (0.08s)
+=== RUN   TestExecPod
+--- PASS: TestExecPod (0.01s)
+=== RUN   TestGetResource
+=== RUN   TestGetResource/Pod_resources
+=== RUN   TestGetResource/Node_resource
+--- PASS: TestGetResource (0.01s)
+    --- PASS: TestGetResource/Pod_resources (0.01s)
+    --- PASS: TestGetResource/Node_resource (0.01s)
+=== RUN   TestListResources
+=== RUN   TestListResources/List_Pod_resources_in_default_namespace
+=== RUN   TestListResources/List_Pod_resources_in_default_namespace_with_label_selector
+=== RUN   TestListResources/List_Pod_resources_across_all_namespaces
+=== RUN   TestListResources/List_Pod_resources_across_all_namespaces_with_label_selector
+=== RUN   TestListResources/List_Node_resources
+--- PASS: TestListResources (0.03s)
+    --- PASS: TestListResources/List_Pod_resources_in_default_namespace (0.01s)
+    --- PASS: TestListResources/List_Pod_resources_in_default_namespace_with_label_selector (0.01s)
+    --- PASS: TestListResources/List_Pod_resources_across_all_namespaces (0.00s)
+    --- PASS: TestListResources/List_Pod_resources_across_all_namespaces_with_label_selector (0.01s)
+    --- PASS: TestListResources/List_Node_resources (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/kubernetes/client	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/kubernetes/mcp	[no test files]
+=== RUN   TestFormatAge
+=== RUN   TestFormatAge/1s
+=== RUN   TestFormatAge/1m0s
+=== RUN   TestFormatAge/1h0m
+=== RUN   TestFormatAge/1d0h
+=== RUN   TestFormatAge/1m4s
+=== RUN   TestFormatAge/1h4m
+=== RUN   TestFormatAge/2d16h
+--- PASS: TestFormatAge (0.00s)
+    --- PASS: TestFormatAge/1s (0.00s)
+    --- PASS: TestFormatAge/1m0s (0.00s)
+    --- PASS: TestFormatAge/1h0m (0.00s)
+    --- PASS: TestFormatAge/1d0h (0.00s)
+    --- PASS: TestFormatAge/1m4s (0.00s)
+    --- PASS: TestFormatAge/1h4m (0.00s)
+    --- PASS: TestFormatAge/2d16h (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/kubernetes/types	(cached)
+=== RUN   TestToolTimeout
+=== RUN   TestToolTimeout/applies_deadline_to_tools/call
+=== RUN   TestToolTimeout/no_deadline_for_other_methods
+=== RUN   TestToolTimeout/timeout_fires_when_handler_is_slow
+=== RUN   TestToolTimeout/no_timeout_when_handler_completes_in_time
+=== RUN   TestToolTimeout/tools_timeout_parameter_is_respected_and_context_is_not_changed
+=== RUN   TestToolTimeout/when_tools_timeout_parameter_is_0,_default_timeout_is_applied
+--- PASS: TestToolTimeout (0.11s)
+    --- PASS: TestToolTimeout/applies_deadline_to_tools/call (0.00s)
+    --- PASS: TestToolTimeout/no_deadline_for_other_methods (0.00s)
+    --- PASS: TestToolTimeout/timeout_fires_when_handler_is_slow (0.05s)
+    --- PASS: TestToolTimeout/no_timeout_when_handler_completes_in_time (0.01s)
+    --- PASS: TestToolTimeout/tools_timeout_parameter_is_respected_and_context_is_not_changed (0.00s)
+    --- PASS: TestToolTimeout/when_tools_timeout_parameter_is_0,_default_timeout_is_applied (0.05s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/middleware/timeout	(cached)
+=== RUN   TestToolsByCategorySync
+--- PASS: TestToolsByCategorySync (0.01s)
+=== RUN   TestToolFilter
+=== RUN   TestToolFilter/nil_disabled_set_is_a_no-op_for_tools/list
+=== RUN   TestToolFilter/empty_disabled_set_is_a_no-op_for_tools/call
+=== RUN   TestToolFilter/tools/list_filters_out_disabled_tools
+=== RUN   TestToolFilter/tools/list_propagates_errors_from_next_without_filtering
+=== RUN   TestToolFilter/tools/call_rejects_disabled_tool_with_descriptive_error
+=== RUN   TestToolFilter/tools/call_allows_enabled_tool_through
+=== RUN   TestToolFilter/other_methods_are_passed_through_unmodified
+--- PASS: TestToolFilter (0.00s)
+    --- PASS: TestToolFilter/nil_disabled_set_is_a_no-op_for_tools/list (0.00s)
+    --- PASS: TestToolFilter/empty_disabled_set_is_a_no-op_for_tools/call (0.00s)
+    --- PASS: TestToolFilter/tools/list_filters_out_disabled_tools (0.00s)
+    --- PASS: TestToolFilter/tools/list_propagates_errors_from_next_without_filtering (0.00s)
+    --- PASS: TestToolFilter/tools/call_rejects_disabled_tool_with_descriptive_error (0.00s)
+    --- PASS: TestToolFilter/tools/call_allows_enabled_tool_through (0.00s)
+    --- PASS: TestToolFilter/other_methods_are_passed_through_unmodified (0.00s)
+=== RUN   TestCategories
+--- PASS: TestCategories (0.00s)
+=== RUN   TestResolveDisabled
+=== RUN   TestResolveDisabled/empty_inputs_return_empty_set
+=== RUN   TestResolveDisabled/expands_a_category_into_its_tool_names
+=== RUN   TestResolveDisabled/merges_categories_and_individual_tool_names_without_duplicates
+=== RUN   TestResolveDisabled/trims_whitespace_and_ignores_empty_entries
+=== RUN   TestResolveDisabled/unknown_category_is_a_hard_error
+=== RUN   TestResolveDisabled/unknown_tool_name_is_a_hard_error
+--- PASS: TestResolveDisabled (0.00s)
+    --- PASS: TestResolveDisabled/empty_inputs_return_empty_set (0.00s)
+    --- PASS: TestResolveDisabled/expands_a_category_into_its_tool_names (0.00s)
+    --- PASS: TestResolveDisabled/merges_categories_and_individual_tool_names_without_duplicates (0.00s)
+    --- PASS: TestResolveDisabled/trims_whitespace_and_ignores_empty_entries (0.00s)
+    --- PASS: TestResolveDisabled/unknown_category_is_a_hard_error (0.00s)
+    --- PASS: TestResolveDisabled/unknown_tool_name_is_a_hard_error (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/middleware/toolfilter	0.014s
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/must-gather/mcp	[no test files]
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/must-gather/omc-client	[no test files]
+=== RUN   TestBuildQueryString
+=== RUN   TestBuildQueryString/valid_query_string_with_one_condition
+=== RUN   TestBuildQueryString/valid_query_string_with_one_condition_and_no_columns
+=== RUN   TestBuildQueryString/valid_query_string_with_multiple_conditions_and_multiple_columns
+=== RUN   TestBuildQueryString/valid_query_string_with_multiple_conditions_and_no_columns
+=== RUN   TestBuildQueryString/query_with_no_conditions_and_multiple_columns
+=== RUN   TestBuildQueryString/query_with_no_conditions_and_no_columns
+=== RUN   TestBuildQueryString/invalid_schema_name
+=== RUN   TestBuildQueryString/invalid_table
+--- PASS: TestBuildQueryString (0.00s)
+    --- PASS: TestBuildQueryString/valid_query_string_with_one_condition (0.00s)
+    --- PASS: TestBuildQueryString/valid_query_string_with_one_condition_and_no_columns (0.00s)
+    --- PASS: TestBuildQueryString/valid_query_string_with_multiple_conditions_and_multiple_columns (0.00s)
+    --- PASS: TestBuildQueryString/valid_query_string_with_multiple_conditions_and_no_columns (0.00s)
+    --- PASS: TestBuildQueryString/query_with_no_conditions_and_multiple_columns (0.00s)
+    --- PASS: TestBuildQueryString/query_with_no_conditions_and_no_columns (0.00s)
+    --- PASS: TestBuildQueryString/invalid_schema_name (0.00s)
+    --- PASS: TestBuildQueryString/invalid_table (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/must-gather/ovsdb-tool	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/must-gather/types	[no test files]
+=== RUN   TestValidateMustGatherPath
+=== RUN   TestValidateMustGatherPath/empty_must_gather_path
+=== RUN   TestValidateMustGatherPath/valid_must_gather_path
+=== RUN   TestValidateMustGatherPath/invalid_must_gather_path
+=== RUN   TestValidateMustGatherPath/relative_must_gather_path
+=== RUN   TestValidateMustGatherPath/absolute_path_without_must-gather.logs
+--- PASS: TestValidateMustGatherPath (0.00s)
+    --- PASS: TestValidateMustGatherPath/empty_must_gather_path (0.00s)
+    --- PASS: TestValidateMustGatherPath/valid_must_gather_path (0.00s)
+    --- PASS: TestValidateMustGatherPath/invalid_must_gather_path (0.00s)
+    --- PASS: TestValidateMustGatherPath/relative_must_gather_path (0.00s)
+    --- PASS: TestValidateMustGatherPath/absolute_path_without_must-gather.logs (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/must-gather/utils	0.004s
+=== RUN   TestValidateIntMax
+=== RUN   TestValidateIntMax/zero_value
+=== RUN   TestValidateIntMax/minimum_valid_value
+=== RUN   TestValidateIntMax/value_below_max
+=== RUN   TestValidateIntMax/value_equals_max
+=== RUN   TestValidateIntMax/value_just_over_max
+=== RUN   TestValidateIntMax/value_exceeds_max_with_unit
+=== RUN   TestValidateIntMax/value_exceeds_max_without_unit
+=== RUN   TestValidateIntMax/negative_value_-1
+=== RUN   TestValidateIntMax/large_negative_value
+--- PASS: TestValidateIntMax (0.00s)
+    --- PASS: TestValidateIntMax/zero_value (0.00s)
+    --- PASS: TestValidateIntMax/minimum_valid_value (0.00s)
+    --- PASS: TestValidateIntMax/value_below_max (0.00s)
+    --- PASS: TestValidateIntMax/value_equals_max (0.00s)
+    --- PASS: TestValidateIntMax/value_just_over_max (0.00s)
+    --- PASS: TestValidateIntMax/value_exceeds_max_with_unit (0.00s)
+    --- PASS: TestValidateIntMax/value_exceeds_max_without_unit (0.00s)
+    --- PASS: TestValidateIntMax/negative_value_-1 (0.00s)
+    --- PASS: TestValidateIntMax/large_negative_value (0.00s)
+=== RUN   TestValidateInterface
+=== RUN   TestValidateInterface/empty_interface
+=== RUN   TestValidateInterface/any_interface
+=== RUN   TestValidateInterface/valid_eth0
+=== RUN   TestValidateInterface/valid_interface_with_dot
+=== RUN   TestValidateInterface/valid_interface_with_underscore
+=== RUN   TestValidateInterface/valid_interface_with_hyphen
+=== RUN   TestValidateInterface/valid_interface_wlan0
+=== RUN   TestValidateInterface/valid_interface_lo
+=== RUN   TestValidateInterface/valid_interface_br-int
+=== RUN   TestValidateInterface/valid_interface_with_numbers
+=== RUN   TestValidateInterface/valid_15_character_interface
+=== RUN   TestValidateInterface/interface_too_long_(16_chars)
+=== RUN   TestValidateInterface/interface_too_long
+=== RUN   TestValidateInterface/interface_with_semicolon
+=== RUN   TestValidateInterface/interface_with_space
+=== RUN   TestValidateInterface/interface_starting_with_hyphen
+=== RUN   TestValidateInterface/interface_starting_with_dot
+=== RUN   TestValidateInterface/interface_starting_with_underscore
+=== RUN   TestValidateInterface/interface_with_pipe
+=== RUN   TestValidateInterface/interface_with_ampersand
+=== RUN   TestValidateInterface/interface_with_backtick
+=== RUN   TestValidateInterface/interface_with_dollar_sign
+=== RUN   TestValidateInterface/interface_with_newline
+=== RUN   TestValidateInterface/interface_with_parentheses
+=== RUN   TestValidateInterface/interface_with_brackets
+=== RUN   TestValidateInterface/interface_with_slash
+=== RUN   TestValidateInterface/interface_with_backslash
+--- PASS: TestValidateInterface (0.00s)
+    --- PASS: TestValidateInterface/empty_interface (0.00s)
+    --- PASS: TestValidateInterface/any_interface (0.00s)
+    --- PASS: TestValidateInterface/valid_eth0 (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_with_dot (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_with_underscore (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_with_hyphen (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_wlan0 (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_lo (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_br-int (0.00s)
+    --- PASS: TestValidateInterface/valid_interface_with_numbers (0.00s)
+    --- PASS: TestValidateInterface/valid_15_character_interface (0.00s)
+    --- PASS: TestValidateInterface/interface_too_long_(16_chars) (0.00s)
+    --- PASS: TestValidateInterface/interface_too_long (0.00s)
+    --- PASS: TestValidateInterface/interface_with_semicolon (0.00s)
+    --- PASS: TestValidateInterface/interface_with_space (0.00s)
+    --- PASS: TestValidateInterface/interface_starting_with_hyphen (0.00s)
+    --- PASS: TestValidateInterface/interface_starting_with_dot (0.00s)
+    --- PASS: TestValidateInterface/interface_starting_with_underscore (0.00s)
+    --- PASS: TestValidateInterface/interface_with_pipe (0.00s)
+    --- PASS: TestValidateInterface/interface_with_ampersand (0.00s)
+    --- PASS: TestValidateInterface/interface_with_backtick (0.00s)
+    --- PASS: TestValidateInterface/interface_with_dollar_sign (0.00s)
+    --- PASS: TestValidateInterface/interface_with_newline (0.00s)
+    --- PASS: TestValidateInterface/interface_with_parentheses (0.00s)
+    --- PASS: TestValidateInterface/interface_with_brackets (0.00s)
+    --- PASS: TestValidateInterface/interface_with_slash (0.00s)
+    --- PASS: TestValidateInterface/interface_with_backslash (0.00s)
+=== RUN   TestValidatePacketFilter
+=== RUN   TestValidatePacketFilter/empty_filter
+=== RUN   TestValidatePacketFilter/simple_tcp_filter
+=== RUN   TestValidatePacketFilter/simple_udp_filter
+=== RUN   TestValidatePacketFilter/simple_icmp_filter
+=== RUN   TestValidatePacketFilter/filter_with_host
+=== RUN   TestValidatePacketFilter/filter_with_host_and_port
+=== RUN   TestValidatePacketFilter/filter_with_src_and_dst
+=== RUN   TestValidatePacketFilter/complex_filter_with_or
+=== RUN   TestValidatePacketFilter/complex_filter_with_and
+=== RUN   TestValidatePacketFilter/filter_with_parentheses
+=== RUN   TestValidatePacketFilter/filter_with_not
+=== RUN   TestValidatePacketFilter/filter_with_port_range
+=== RUN   TestValidatePacketFilter/filter_with_greater/less_operators
+=== RUN   TestValidatePacketFilter/filter_with_net
+=== RUN   TestValidatePacketFilter/filter_with_vlan
+=== RUN   TestValidatePacketFilter/filter_with_ip_proto
+=== RUN   TestValidatePacketFilter/filter_with_ether
+=== RUN   TestValidatePacketFilter/filter_with_broadcast
+=== RUN   TestValidatePacketFilter/filter_with_multicast
+=== RUN   TestValidatePacketFilter/complex_nested_filter
+=== RUN   TestValidatePacketFilter/filter_with_IPv6
+=== RUN   TestValidatePacketFilter/filter_with_less
+=== RUN   TestValidatePacketFilter/invalid_filter_-_semicolon_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_pipe_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_ampersand_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_backtick_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_dollar_sign_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_command_substitution
+=== RUN   TestValidatePacketFilter/invalid_filter_-_newline_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_null_byte_injection
+=== RUN   TestValidatePacketFilter/invalid_filter_-_double_pipe
+=== RUN   TestValidatePacketFilter/invalid_filter_-_double_ampersand
+=== RUN   TestValidatePacketFilter/filter_at_max_length_(1024_chars)
+=== RUN   TestValidatePacketFilter/filter_exceeds_max_length_(1025_chars)
+--- PASS: TestValidatePacketFilter (0.00s)
+    --- PASS: TestValidatePacketFilter/empty_filter (0.00s)
+    --- PASS: TestValidatePacketFilter/simple_tcp_filter (0.00s)
+    --- PASS: TestValidatePacketFilter/simple_udp_filter (0.00s)
+    --- PASS: TestValidatePacketFilter/simple_icmp_filter (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_host (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_host_and_port (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_src_and_dst (0.00s)
+    --- PASS: TestValidatePacketFilter/complex_filter_with_or (0.00s)
+    --- PASS: TestValidatePacketFilter/complex_filter_with_and (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_parentheses (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_not (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_port_range (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_greater/less_operators (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_net (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_vlan (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_ip_proto (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_ether (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_broadcast (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_multicast (0.00s)
+    --- PASS: TestValidatePacketFilter/complex_nested_filter (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_IPv6 (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_with_less (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_semicolon_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_pipe_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_ampersand_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_backtick_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_dollar_sign_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_command_substitution (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_newline_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_null_byte_injection (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_double_pipe (0.00s)
+    --- PASS: TestValidatePacketFilter/invalid_filter_-_double_ampersand (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_at_max_length_(1024_chars) (0.00s)
+    --- PASS: TestValidatePacketFilter/filter_exceeds_max_length_(1025_chars) (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/network-tools/mcp	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/network-tools/types	[no test files]
+=== RUN   TestValidateDatabase
+=== RUN   TestValidateDatabase/valid_nbdb
+=== RUN   TestValidateDatabase/valid_sbdb
+=== RUN   TestValidateDatabase/invalid_empty
+=== RUN   TestValidateDatabase/invalid_unknown
+=== RUN   TestValidateDatabase/invalid_NBDB_uppercase
+--- PASS: TestValidateDatabase (0.00s)
+    --- PASS: TestValidateDatabase/valid_nbdb (0.00s)
+    --- PASS: TestValidateDatabase/valid_sbdb (0.00s)
+    --- PASS: TestValidateDatabase/invalid_empty (0.00s)
+    --- PASS: TestValidateDatabase/invalid_unknown (0.00s)
+    --- PASS: TestValidateDatabase/invalid_NBDB_uppercase (0.00s)
+=== RUN   TestValidateRecordName
+=== RUN   TestValidateRecordName/UUID_format
+=== RUN   TestValidateRecordName/short_UUID
+=== RUN   TestValidateRecordName/logical_switch_name
+=== RUN   TestValidateRecordName/logical_router_name
+=== RUN   TestValidateRecordName/cluster_router
+=== RUN   TestValidateRecordName/port_name
+=== RUN   TestValidateRecordName/empty
+=== RUN   TestValidateRecordName/semicolon_injection
+=== RUN   TestValidateRecordName/pipe_injection
+=== RUN   TestValidateRecordName/backtick_injection
+=== RUN   TestValidateRecordName/dollar_injection
+--- PASS: TestValidateRecordName (0.00s)
+    --- PASS: TestValidateRecordName/UUID_format (0.00s)
+    --- PASS: TestValidateRecordName/short_UUID (0.00s)
+    --- PASS: TestValidateRecordName/logical_switch_name (0.00s)
+    --- PASS: TestValidateRecordName/logical_router_name (0.00s)
+    --- PASS: TestValidateRecordName/cluster_router (0.00s)
+    --- PASS: TestValidateRecordName/port_name (0.00s)
+    --- PASS: TestValidateRecordName/empty (0.00s)
+    --- PASS: TestValidateRecordName/semicolon_injection (0.00s)
+    --- PASS: TestValidateRecordName/pipe_injection (0.00s)
+    --- PASS: TestValidateRecordName/backtick_injection (0.00s)
+    --- PASS: TestValidateRecordName/dollar_injection (0.00s)
+=== RUN   TestValidateDatapath
+=== RUN   TestValidateDatapath/logical_switch_name
+=== RUN   TestValidateDatapath/join_switch
+=== RUN   TestValidateDatapath/external_switch
+=== RUN   TestValidateDatapath/UUID
+=== RUN   TestValidateDatapath/empty
+=== RUN   TestValidateDatapath/injection
+--- PASS: TestValidateDatapath (0.00s)
+    --- PASS: TestValidateDatapath/logical_switch_name (0.00s)
+    --- PASS: TestValidateDatapath/join_switch (0.00s)
+    --- PASS: TestValidateDatapath/external_switch (0.00s)
+    --- PASS: TestValidateDatapath/UUID (0.00s)
+    --- PASS: TestValidateDatapath/empty (0.00s)
+    --- PASS: TestValidateDatapath/injection (0.00s)
+=== RUN   TestValidateMicroflow
+=== RUN   TestValidateMicroflow/basic_inport_with_IP
+=== RUN   TestValidateMicroflow/icmp_trace
+=== RUN   TestValidateMicroflow/tcp_trace_with_port
+=== RUN   TestValidateMicroflow/egress_traffic
+=== RUN   TestValidateMicroflow/empty
+=== RUN   TestValidateMicroflow/semicolon_injection
+=== RUN   TestValidateMicroflow/pipe_injection
+=== RUN   TestValidateMicroflow/backtick_injection
+--- PASS: TestValidateMicroflow (0.00s)
+    --- PASS: TestValidateMicroflow/basic_inport_with_IP (0.00s)
+    --- PASS: TestValidateMicroflow/icmp_trace (0.00s)
+    --- PASS: TestValidateMicroflow/tcp_trace_with_port (0.00s)
+    --- PASS: TestValidateMicroflow/egress_traffic (0.00s)
+    --- PASS: TestValidateMicroflow/empty (0.00s)
+    --- PASS: TestValidateMicroflow/semicolon_injection (0.00s)
+    --- PASS: TestValidateMicroflow/pipe_injection (0.00s)
+    --- PASS: TestValidateMicroflow/backtick_injection (0.00s)
+=== RUN   TestValidateColumnSpec
+=== RUN   TestValidateColumnSpec/empty_allowed
+=== RUN   TestValidateColumnSpec/single_column
+=== RUN   TestValidateColumnSpec/multiple_columns
+=== RUN   TestValidateColumnSpec/with_underscores
+=== RUN   TestValidateColumnSpec/injection_attempt
+--- PASS: TestValidateColumnSpec (0.00s)
+    --- PASS: TestValidateColumnSpec/empty_allowed (0.00s)
+    --- PASS: TestValidateColumnSpec/single_column (0.00s)
+    --- PASS: TestValidateColumnSpec/multiple_columns (0.00s)
+    --- PASS: TestValidateColumnSpec/with_underscores (0.00s)
+    --- PASS: TestValidateColumnSpec/injection_attempt (0.00s)
+=== RUN   TestGetDBCommand
+=== RUN   TestGetDBCommand/nbdb_returns_ovn-nbctl
+=== RUN   TestGetDBCommand/sbdb_returns_ovn-sbctl
+=== RUN   TestGetDBCommand/unknown_defaults_to_ovn-nbctl
+--- PASS: TestGetDBCommand (0.00s)
+    --- PASS: TestGetDBCommand/nbdb_returns_ovn-nbctl (0.00s)
+    --- PASS: TestGetDBCommand/sbdb_returns_ovn-sbctl (0.00s)
+    --- PASS: TestGetDBCommand/unknown_defaults_to_ovn-nbctl (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/ovn/mcp	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/ovn/types	[no test files]
+=== RUN   TestValidateBridgeName
+=== RUN   TestValidateBridgeName/valid_bridge_name_with_hyphen
+=== RUN   TestValidateBridgeName/valid_bridge_name_with_underscore
+=== RUN   TestValidateBridgeName/valid_bridge_name_alphanumeric
+=== RUN   TestValidateBridgeName/valid_bridge_name_mixed
+=== RUN   TestValidateBridgeName/empty_bridge_name_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_space_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_slash_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_semicolon_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_pipe_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_dollar_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_backtick_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_special_chars_returns_error
+=== RUN   TestValidateBridgeName/bridge_name_with_parentheses_returns_error
+--- PASS: TestValidateBridgeName (0.00s)
+    --- PASS: TestValidateBridgeName/valid_bridge_name_with_hyphen (0.00s)
+    --- PASS: TestValidateBridgeName/valid_bridge_name_with_underscore (0.00s)
+    --- PASS: TestValidateBridgeName/valid_bridge_name_alphanumeric (0.00s)
+    --- PASS: TestValidateBridgeName/valid_bridge_name_mixed (0.00s)
+    --- PASS: TestValidateBridgeName/empty_bridge_name_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_space_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_slash_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_semicolon_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_pipe_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_dollar_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_backtick_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_special_chars_returns_error (0.00s)
+    --- PASS: TestValidateBridgeName/bridge_name_with_parentheses_returns_error (0.00s)
+=== RUN   TestValidateFlowSpec
+=== RUN   TestValidateFlowSpec/valid_flow_with_in_port
+=== RUN   TestValidateFlowSpec/valid_flow_with_IP_addresses
+=== RUN   TestValidateFlowSpec/valid_flow_with_TCP_ports
+=== RUN   TestValidateFlowSpec/valid_flow_with_brackets
+=== RUN   TestValidateFlowSpec/valid_flow_with_parentheses
+=== RUN   TestValidateFlowSpec/valid_flow_with_forward_slash
+=== RUN   TestValidateFlowSpec/empty_flow_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_semicolon_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_ampersand_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_pipe_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_dollar_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_backtick_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_less_than_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_greater_than_returns_error
+=== RUN   TestValidateFlowSpec/flow_with_backslash_returns_error
+--- PASS: TestValidateFlowSpec (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_in_port (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_IP_addresses (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_TCP_ports (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_brackets (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_parentheses (0.00s)
+    --- PASS: TestValidateFlowSpec/valid_flow_with_forward_slash (0.00s)
+    --- PASS: TestValidateFlowSpec/empty_flow_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_semicolon_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_ampersand_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_pipe_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_dollar_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_backtick_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_less_than_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_greater_than_returns_error (0.00s)
+    --- PASS: TestValidateFlowSpec/flow_with_backslash_returns_error (0.00s)
+=== RUN   TestValidateConntrackParams
+=== RUN   TestValidateConntrackParams/empty_params_array_is_valid
+=== RUN   TestValidateConntrackParams/valid_zone_parameter
+=== RUN   TestValidateConntrackParams/valid_mark_parameter_with_hex
+=== RUN   TestValidateConntrackParams/valid_labels_parameter_with_hex
+=== RUN   TestValidateConntrackParams/valid_flag_parameter
+=== RUN   TestValidateConntrackParams/valid_multiple_flags
+=== RUN   TestValidateConntrackParams/valid_src_parameter_with_IP
+=== RUN   TestValidateConntrackParams/valid_dst_parameter_with_IP
+=== RUN   TestValidateConntrackParams/valid_multiple_parameters
+=== RUN   TestValidateConntrackParams/valid_parameter_with_colon
+=== RUN   TestValidateConntrackParams/valid_parameter_with_comma
+=== RUN   TestValidateConntrackParams/valid_parameter_with_forward_slash
+=== RUN   TestValidateConntrackParams/valid_parameter_with_underscore
+=== RUN   TestValidateConntrackParams/valid_parameter_with_hyphen_in_name
+=== RUN   TestValidateConntrackParams/empty_string_parameter_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_semicolon_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_ampersand_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_pipe_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_dollar_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_backtick_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_less_than_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_greater_than_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_backslash_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_opening_parenthesis_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_closing_parenthesis_returns_error
+=== RUN   TestValidateConntrackParams/invalid_format_without_equals_or_flag_returns_error
+=== RUN   TestValidateConntrackParams/invalid_flag_format_returns_error
+=== RUN   TestValidateConntrackParams/parameter_with_space_returns_error
+=== RUN   TestValidateConntrackParams/one_valid_and_one_invalid_parameter_returns_error
+--- PASS: TestValidateConntrackParams (0.00s)
+    --- PASS: TestValidateConntrackParams/empty_params_array_is_valid (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_zone_parameter (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_mark_parameter_with_hex (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_labels_parameter_with_hex (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_flag_parameter (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_multiple_flags (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_src_parameter_with_IP (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_dst_parameter_with_IP (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_multiple_parameters (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_parameter_with_colon (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_parameter_with_comma (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_parameter_with_forward_slash (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_parameter_with_underscore (0.00s)
+    --- PASS: TestValidateConntrackParams/valid_parameter_with_hyphen_in_name (0.00s)
+    --- PASS: TestValidateConntrackParams/empty_string_parameter_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_semicolon_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_ampersand_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_pipe_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_dollar_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_backtick_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_less_than_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_greater_than_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_backslash_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_opening_parenthesis_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_closing_parenthesis_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/invalid_format_without_equals_or_flag_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/invalid_flag_format_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/parameter_with_space_returns_error (0.00s)
+    --- PASS: TestValidateConntrackParams/one_valid_and_one_invalid_parameter_returns_error (0.00s)
+=== RUN   TestValidateVsctlAction
+=== RUN   TestValidateVsctlAction/valid_show
+=== RUN   TestValidateVsctlAction/valid_list-br
+=== RUN   TestValidateVsctlAction/valid_list-ports
+=== RUN   TestValidateVsctlAction/valid_list-ifaces
+=== RUN   TestValidateVsctlAction/empty_action_returns_error
+=== RUN   TestValidateVsctlAction/unknown_action_returns_error
+=== RUN   TestValidateVsctlAction/typo_of_show_returns_error
+=== RUN   TestValidateVsctlAction/uppercase_show_returns_error
+=== RUN   TestValidateVsctlAction/titlecase_show_returns_error
+=== RUN   TestValidateVsctlAction/trailing_space_returns_error
+=== RUN   TestValidateVsctlAction/leading_space_returns_error
+=== RUN   TestValidateVsctlAction/ofctl_action_leaks_in_returns_error
+=== RUN   TestValidateVsctlAction/appctl_action_leaks_in_returns_error
+=== RUN   TestValidateVsctlAction/appctl_trace_leaks_in_returns_error
+--- PASS: TestValidateVsctlAction (0.00s)
+    --- PASS: TestValidateVsctlAction/valid_show (0.00s)
+    --- PASS: TestValidateVsctlAction/valid_list-br (0.00s)
+    --- PASS: TestValidateVsctlAction/valid_list-ports (0.00s)
+    --- PASS: TestValidateVsctlAction/valid_list-ifaces (0.00s)
+    --- PASS: TestValidateVsctlAction/empty_action_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/unknown_action_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/typo_of_show_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/uppercase_show_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/titlecase_show_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/trailing_space_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/leading_space_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/ofctl_action_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/appctl_action_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateVsctlAction/appctl_trace_leaks_in_returns_error (0.00s)
+=== RUN   TestValidateOfctlAction
+=== RUN   TestValidateOfctlAction/valid_dump-flows
+=== RUN   TestValidateOfctlAction/empty_action_returns_error
+=== RUN   TestValidateOfctlAction/unknown_action_returns_error
+=== RUN   TestValidateOfctlAction/typo_returns_error
+=== RUN   TestValidateOfctlAction/uppercase_returns_error
+=== RUN   TestValidateOfctlAction/titlecase_returns_error
+=== RUN   TestValidateOfctlAction/trailing_space_returns_error
+=== RUN   TestValidateOfctlAction/leading_space_returns_error
+=== RUN   TestValidateOfctlAction/vsctl_action_leaks_in_returns_error
+=== RUN   TestValidateOfctlAction/vsctl_list-br_leaks_in_returns_error
+=== RUN   TestValidateOfctlAction/appctl_action_leaks_in_returns_error
+--- PASS: TestValidateOfctlAction (0.00s)
+    --- PASS: TestValidateOfctlAction/valid_dump-flows (0.00s)
+    --- PASS: TestValidateOfctlAction/empty_action_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/unknown_action_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/typo_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/uppercase_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/titlecase_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/trailing_space_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/leading_space_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/vsctl_action_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/vsctl_list-br_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateOfctlAction/appctl_action_leaks_in_returns_error (0.00s)
+=== RUN   TestValidateAppctlAction
+=== RUN   TestValidateAppctlAction/valid_dpctl/dump-conntrack
+=== RUN   TestValidateAppctlAction/valid_ofproto/trace
+=== RUN   TestValidateAppctlAction/empty_action_returns_error
+=== RUN   TestValidateAppctlAction/unknown_action_returns_error
+=== RUN   TestValidateAppctlAction/missing_slash_in_ofproto_trace_returns_error
+=== RUN   TestValidateAppctlAction/missing_slash_in_dpctl_dump_conntrack_returns_error
+=== RUN   TestValidateAppctlAction/backslash_instead_of_slash_returns_error
+=== RUN   TestValidateAppctlAction/uppercase_returns_error
+=== RUN   TestValidateAppctlAction/titlecase_returns_error
+=== RUN   TestValidateAppctlAction/trailing_space_returns_error
+=== RUN   TestValidateAppctlAction/leading_space_returns_error
+=== RUN   TestValidateAppctlAction/vsctl_action_leaks_in_returns_error
+=== RUN   TestValidateAppctlAction/ofctl_action_leaks_in_returns_error
+=== RUN   TestValidateAppctlAction/partial_match_dpctl_returns_error
+=== RUN   TestValidateAppctlAction/partial_match_trace_returns_error
+--- PASS: TestValidateAppctlAction (0.00s)
+    --- PASS: TestValidateAppctlAction/valid_dpctl/dump-conntrack (0.00s)
+    --- PASS: TestValidateAppctlAction/valid_ofproto/trace (0.00s)
+    --- PASS: TestValidateAppctlAction/empty_action_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/unknown_action_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/missing_slash_in_ofproto_trace_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/missing_slash_in_dpctl_dump_conntrack_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/backslash_instead_of_slash_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/uppercase_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/titlecase_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/trailing_space_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/leading_space_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/vsctl_action_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/ofctl_action_leaks_in_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/partial_match_dpctl_returns_error (0.00s)
+    --- PASS: TestValidateAppctlAction/partial_match_trace_returns_error (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/ovs/mcp	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/ovs/types	[no test files]
+=== RUN   TestGetCommandOutput
+=== RUN   TestGetCommandOutput/get_ovs-vsctl_output_without_pattern
+=== RUN   TestGetCommandOutput/get_ovs-ofctl_output_without_pattern
+=== RUN   TestGetCommandOutput/get_ip_addr_show_output
+=== RUN   TestGetCommandOutput/filter_with_pattern_no_matches
+=== RUN   TestGetCommandOutput/limit_with_head
+=== RUN   TestGetCommandOutput/limit_with_tail
+=== RUN   TestGetCommandOutput/non-existent_file
+=== RUN   TestGetCommandOutput/invalid_sosreport_path
+=== RUN   TestGetCommandOutput/invalid_regex_pattern
+--- PASS: TestGetCommandOutput (0.00s)
+    --- PASS: TestGetCommandOutput/get_ovs-vsctl_output_without_pattern (0.00s)
+    --- PASS: TestGetCommandOutput/get_ovs-ofctl_output_without_pattern (0.00s)
+    --- PASS: TestGetCommandOutput/get_ip_addr_show_output (0.00s)
+    --- PASS: TestGetCommandOutput/filter_with_pattern_no_matches (0.00s)
+    --- PASS: TestGetCommandOutput/limit_with_head (0.00s)
+    --- PASS: TestGetCommandOutput/limit_with_tail (0.00s)
+    --- PASS: TestGetCommandOutput/non-existent_file (0.00s)
+    --- PASS: TestGetCommandOutput/invalid_sosreport_path (0.00s)
+    --- PASS: TestGetCommandOutput/invalid_regex_pattern (0.00s)
+=== RUN   TestListPlugins
+=== RUN   TestListPlugins/valid_sosreport
+=== RUN   TestListPlugins/non-existent_path
+--- PASS: TestListPlugins (0.00s)
+    --- PASS: TestListPlugins/valid_sosreport (0.00s)
+    --- PASS: TestListPlugins/non-existent_path (0.00s)
+=== RUN   TestListCommands
+=== RUN   TestListCommands/openvswitch_plugin
+=== RUN   TestListCommands/networking_plugin
+=== RUN   TestListCommands/container_log_plugin_with_no_commands
+=== RUN   TestListCommands/non-existent_plugin
+--- PASS: TestListCommands (0.00s)
+    --- PASS: TestListCommands/openvswitch_plugin (0.00s)
+    --- PASS: TestListCommands/networking_plugin (0.00s)
+    --- PASS: TestListCommands/container_log_plugin_with_no_commands (0.00s)
+    --- PASS: TestListCommands/non-existent_plugin (0.00s)
+=== RUN   TestSearchCommands
+=== RUN   TestSearchCommands/search_for_ovs_commands
+=== RUN   TestSearchCommands/search_for_ip_command
+=== RUN   TestSearchCommands/search_with_no_matches
+=== RUN   TestSearchCommands/invalid_regex_pattern
+--- PASS: TestSearchCommands (0.00s)
+    --- PASS: TestSearchCommands/search_for_ovs_commands (0.00s)
+    --- PASS: TestSearchCommands/search_for_ip_command (0.00s)
+    --- PASS: TestSearchCommands/search_with_no_matches (0.00s)
+    --- PASS: TestSearchCommands/invalid_regex_pattern (0.00s)
+=== RUN   TestGetPodLogs
+=== RUN   TestGetPodLogs/get_first_container_when_container_omitted
+=== RUN   TestGetPodLogs/get_specific_container
+=== RUN   TestGetPodLogs/filter_with_pattern
+=== RUN   TestGetPodLogs/pod_not_found
+=== RUN   TestGetPodLogs/container_not_found
+=== RUN   TestGetPodLogs/pattern_with_no_matches
+=== RUN   TestGetPodLogs/does_not_match_other_pods
+=== RUN   TestGetPodLogs/limit_with_head
+=== RUN   TestGetPodLogs/missing_namespace
+=== RUN   TestGetPodLogs/missing_name
+=== RUN   TestGetPodLogs/invalid_regex_pattern
+=== RUN   TestGetPodLogs/invalid_sosreport_path
+--- PASS: TestGetPodLogs (0.00s)
+    --- PASS: TestGetPodLogs/get_first_container_when_container_omitted (0.00s)
+    --- PASS: TestGetPodLogs/get_specific_container (0.00s)
+    --- PASS: TestGetPodLogs/filter_with_pattern (0.00s)
+    --- PASS: TestGetPodLogs/pod_not_found (0.00s)
+    --- PASS: TestGetPodLogs/container_not_found (0.00s)
+    --- PASS: TestGetPodLogs/pattern_with_no_matches (0.00s)
+    --- PASS: TestGetPodLogs/does_not_match_other_pods (0.00s)
+    --- PASS: TestGetPodLogs/limit_with_head (0.00s)
+    --- PASS: TestGetPodLogs/missing_namespace (0.00s)
+    --- PASS: TestGetPodLogs/missing_name (0.00s)
+    --- PASS: TestGetPodLogs/invalid_regex_pattern (0.00s)
+    --- PASS: TestGetPodLogs/invalid_sosreport_path (0.00s)
+=== RUN   TestMatchesContainerLogFile
+=== RUN   TestMatchesContainerLogFile/matches_first_container_without_container_filter
+=== RUN   TestMatchesContainerLogFile/matches_specific_container
+=== RUN   TestMatchesContainerLogFile/rejects_wrong_container
+=== RUN   TestMatchesContainerLogFile/rejects_container_name_prefix
+=== RUN   TestMatchesContainerLogFile/rejects_different_pod
+=== RUN   TestMatchesContainerLogFile/supports_gzip_suffix
+--- PASS: TestMatchesContainerLogFile (0.00s)
+    --- PASS: TestMatchesContainerLogFile/matches_first_container_without_container_filter (0.00s)
+    --- PASS: TestMatchesContainerLogFile/matches_specific_container (0.00s)
+    --- PASS: TestMatchesContainerLogFile/rejects_wrong_container (0.00s)
+    --- PASS: TestMatchesContainerLogFile/rejects_container_name_prefix (0.00s)
+    --- PASS: TestMatchesContainerLogFile/rejects_different_pod (0.00s)
+    --- PASS: TestMatchesContainerLogFile/supports_gzip_suffix (0.00s)
+=== RUN   TestLoadManifest
+=== RUN   TestLoadManifest/valid_manifest
+=== RUN   TestLoadManifest/non-existent_path
+--- PASS: TestLoadManifest (0.00s)
+    --- PASS: TestLoadManifest/valid_manifest (0.00s)
+    --- PASS: TestLoadManifest/non-existent_path (0.00s)
+=== RUN   TestReadLines
+=== RUN   TestReadLines/reads_all_lines
+--- PASS: TestReadLines (0.00s)
+    --- PASS: TestReadLines/reads_all_lines (0.00s)
+=== RUN   TestValidateRelativePath
+=== RUN   TestValidateRelativePath/valid_simple_path
+=== RUN   TestValidateRelativePath/valid_nested_path
+=== RUN   TestValidateRelativePath/invalid_traversal_with_..
+=== RUN   TestValidateRelativePath/invalid_traversal_in_middle
+=== RUN   TestValidateRelativePath/invalid_absolute_path
+=== RUN   TestValidateRelativePath/valid_path_with_._current_dir
+--- PASS: TestValidateRelativePath (0.00s)
+    --- PASS: TestValidateRelativePath/valid_simple_path (0.00s)
+    --- PASS: TestValidateRelativePath/valid_nested_path (0.00s)
+    --- PASS: TestValidateRelativePath/invalid_traversal_with_.. (0.00s)
+    --- PASS: TestValidateRelativePath/invalid_traversal_in_middle (0.00s)
+    --- PASS: TestValidateRelativePath/invalid_absolute_path (0.00s)
+    --- PASS: TestValidateRelativePath/valid_path_with_._current_dir (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/sosreport/mcp	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/sosreport/types	[no test files]
+=== RUN   TestStripEmptyLines
+=== RUN   TestStripEmptyLines/strip_empty_lines_with_no_lines
+=== RUN   TestStripEmptyLines/strip_empty_lines_with_no_empty_lines
+=== RUN   TestStripEmptyLines/strip_empty_lines_with_empty_lines
+=== RUN   TestStripEmptyLines/strip_empty_lines_with_empty_lines_and_non_empty_lines
+=== RUN   TestStripEmptyLines/strip_whitespace-only_lines
+--- PASS: TestStripEmptyLines (0.00s)
+    --- PASS: TestStripEmptyLines/strip_empty_lines_with_no_lines (0.00s)
+    --- PASS: TestStripEmptyLines/strip_empty_lines_with_no_empty_lines (0.00s)
+    --- PASS: TestStripEmptyLines/strip_empty_lines_with_empty_lines (0.00s)
+    --- PASS: TestStripEmptyLines/strip_empty_lines_with_empty_lines_and_non_empty_lines (0.00s)
+    --- PASS: TestStripEmptyLines/strip_whitespace-only_lines (0.00s)
+=== RUN   TestValidateShellMetacharacters
+=== RUN   TestValidateShellMetacharacters/empty_string
+=== RUN   TestValidateShellMetacharacters/valid_with_hyphens
+=== RUN   TestValidateShellMetacharacters/valid_with_equals
+=== RUN   TestValidateShellMetacharacters/valid_with_spaces
+=== RUN   TestValidateShellMetacharacters/invalid_with_semicolon
+=== RUN   TestValidateShellMetacharacters/invalid_with_ampersand
+=== RUN   TestValidateShellMetacharacters/invalid_with_pipe
+=== RUN   TestValidateShellMetacharacters/invalid_with_dollar_sign
+=== RUN   TestValidateShellMetacharacters/invalid_with_backtick
+=== RUN   TestValidateShellMetacharacters/invalid_with_less_than
+=== RUN   TestValidateShellMetacharacters/invalid_with_greater_than
+=== RUN   TestValidateShellMetacharacters/invalid_with_backslash
+=== RUN   TestValidateShellMetacharacters/invalid_with_opening_parenthesis
+=== RUN   TestValidateShellMetacharacters/invalid_with_closing_parenthesis
+=== RUN   TestValidateShellMetacharacters/invalid_with_multiple_metacharacters
+=== RUN   TestValidateShellMetacharacters/invalid_with_semicolon_only
+=== RUN   TestValidateShellMetacharacters/invalid_with_command_substitution
+=== RUN   TestValidateShellMetacharacters/invalid_with_backtick_command_substitution
+=== RUN   TestValidateShellMetacharacters/valid_IP_address
+=== RUN   TestValidateShellMetacharacters/valid_CIDR_notation
+=== RUN   TestValidateShellMetacharacters/valid_with_port_number
+=== RUN   TestValidateShellMetacharacters/valid_with_ampersand
+=== RUN   TestValidateShellMetacharacters/valid_with_brackets
+=== RUN   TestValidateShellMetacharacters/invalid_with_brackets
+=== RUN   TestValidateShellMetacharacters/invalid_with_dollar_sign#01
+--- PASS: TestValidateShellMetacharacters (0.00s)
+    --- PASS: TestValidateShellMetacharacters/empty_string (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_hyphens (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_equals (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_spaces (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_semicolon (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_ampersand (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_pipe (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_dollar_sign (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_backtick (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_less_than (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_greater_than (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_backslash (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_opening_parenthesis (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_closing_parenthesis (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_multiple_metacharacters (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_semicolon_only (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_command_substitution (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_backtick_command_substitution (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_IP_address (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_CIDR_notation (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_port_number (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_ampersand (0.00s)
+    --- PASS: TestValidateShellMetacharacters/valid_with_brackets (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_brackets (0.00s)
+    --- PASS: TestValidateShellMetacharacters/invalid_with_dollar_sign#01 (0.00s)
+=== RUN   TestValidatePath
+=== RUN   TestValidatePath/empty_path_allowed
+=== RUN   TestValidatePath/empty_path_not_allowed
+=== RUN   TestValidatePath/root_only
+=== RUN   TestValidatePath/simple_absolute_path
+=== RUN   TestValidatePath/nested_with_allowed_punctuation
+=== RUN   TestValidatePath/digits_in_path
+=== RUN   TestValidatePath/relative_path_rejected
+=== RUN   TestValidatePath/relative_with_dot_slash
+=== RUN   TestValidatePath/double_dot_segment_in_middle
+=== RUN   TestValidatePath/double_dot_segment_at_end
+=== RUN   TestValidatePath/double_dot_only_after_root
+=== RUN   TestValidatePath/triple_dot_segment_is_not_traversal_token
+=== RUN   TestValidatePath/single_dot_segment_allowed
+=== RUN   TestValidatePath/space_in_path
+=== RUN   TestValidatePath/semicolon_shell_metacharacter
+=== RUN   TestValidatePath/pipe_character
+=== RUN   TestValidatePath/dollar_sign
+=== RUN   TestValidatePath/null_byte
+=== RUN   TestValidatePath/tab_character
+=== RUN   TestValidatePath/non-ASCII_letter
+=== RUN   TestValidatePath/pathType_appears_in_absolute_path_error
+--- PASS: TestValidatePath (0.00s)
+    --- PASS: TestValidatePath/empty_path_allowed (0.00s)
+    --- PASS: TestValidatePath/empty_path_not_allowed (0.00s)
+    --- PASS: TestValidatePath/root_only (0.00s)
+    --- PASS: TestValidatePath/simple_absolute_path (0.00s)
+    --- PASS: TestValidatePath/nested_with_allowed_punctuation (0.00s)
+    --- PASS: TestValidatePath/digits_in_path (0.00s)
+    --- PASS: TestValidatePath/relative_path_rejected (0.00s)
+    --- PASS: TestValidatePath/relative_with_dot_slash (0.00s)
+    --- PASS: TestValidatePath/double_dot_segment_in_middle (0.00s)
+    --- PASS: TestValidatePath/double_dot_segment_at_end (0.00s)
+    --- PASS: TestValidatePath/double_dot_only_after_root (0.00s)
+    --- PASS: TestValidatePath/triple_dot_segment_is_not_traversal_token (0.00s)
+    --- PASS: TestValidatePath/single_dot_segment_allowed (0.00s)
+    --- PASS: TestValidatePath/space_in_path (0.00s)
+    --- PASS: TestValidatePath/semicolon_shell_metacharacter (0.00s)
+    --- PASS: TestValidatePath/pipe_character (0.00s)
+    --- PASS: TestValidatePath/dollar_sign (0.00s)
+    --- PASS: TestValidatePath/null_byte (0.00s)
+    --- PASS: TestValidatePath/tab_character (0.00s)
+    --- PASS: TestValidatePath/non-ASCII_letter (0.00s)
+    --- PASS: TestValidatePath/pathType_appears_in_absolute_path_error (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils	(cached)
+=== RUN   TestNewCommand
+=== RUN   TestNewCommand/single_base_command
+=== RUN   TestNewCommand/multiple_base_commands
+=== RUN   TestNewCommand/empty_base_command
+=== RUN   TestNewCommand/command_with_flags
+=== RUN   TestNewCommand/nil_base_command
+--- PASS: TestNewCommand (0.00s)
+    --- PASS: TestNewCommand/single_base_command (0.00s)
+    --- PASS: TestNewCommand/multiple_base_commands (0.00s)
+    --- PASS: TestNewCommand/empty_base_command (0.00s)
+    --- PASS: TestNewCommand/command_with_flags (0.00s)
+    --- PASS: TestNewCommand/nil_base_command (0.00s)
+=== RUN   TestCommandBuilder_Add
+=== RUN   TestCommandBuilder_Add/add_single_argument
+=== RUN   TestCommandBuilder_Add/add_multiple_arguments_at_once
+=== RUN   TestCommandBuilder_Add/add_arguments_in_multiple_calls
+=== RUN   TestCommandBuilder_Add/add_empty_arguments
+=== RUN   TestCommandBuilder_Add/add_to_empty_base_command
+=== RUN   TestCommandBuilder_Add/chain_multiple_add_calls
+=== RUN   TestCommandBuilder_Add/add_arguments_with_special_characters
+--- PASS: TestCommandBuilder_Add (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_single_argument (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_multiple_arguments_at_once (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_arguments_in_multiple_calls (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_empty_arguments (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_to_empty_base_command (0.00s)
+    --- PASS: TestCommandBuilder_Add/chain_multiple_add_calls (0.00s)
+    --- PASS: TestCommandBuilder_Add/add_arguments_with_special_characters (0.00s)
+=== RUN   TestCommandBuilder_AddIf
+=== RUN   TestCommandBuilder_AddIf/condition_true_-_adds_arguments
+=== RUN   TestCommandBuilder_AddIf/condition_false_-_does_not_add_arguments
+=== RUN   TestCommandBuilder_AddIf/condition_true_with_empty_args
+=== RUN   TestCommandBuilder_AddIf/condition_false_with_empty_args
+=== RUN   TestCommandBuilder_AddIf/condition_true_with_single_arg
+=== RUN   TestCommandBuilder_AddIf/condition_false_with_single_arg
+--- PASS: TestCommandBuilder_AddIf (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_true_-_adds_arguments (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_false_-_does_not_add_arguments (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_true_with_empty_args (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_false_with_empty_args (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_true_with_single_arg (0.00s)
+    --- PASS: TestCommandBuilder_AddIf/condition_false_with_single_arg (0.00s)
+=== RUN   TestCommandBuilder_AddIfNotEmpty
+=== RUN   TestCommandBuilder_AddIfNotEmpty/non-empty_value_-_adds_arguments
+=== RUN   TestCommandBuilder_AddIfNotEmpty/empty_value_-_does_not_add_arguments
+=== RUN   TestCommandBuilder_AddIfNotEmpty/whitespace_only_value_-_adds_arguments
+=== RUN   TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_empty_args
+=== RUN   TestCommandBuilder_AddIfNotEmpty/empty_value_with_empty_args
+=== RUN   TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_single_arg
+=== RUN   TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_multiple_args
+--- PASS: TestCommandBuilder_AddIfNotEmpty (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/non-empty_value_-_adds_arguments (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/empty_value_-_does_not_add_arguments (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/whitespace_only_value_-_adds_arguments (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_empty_args (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/empty_value_with_empty_args (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_single_arg (0.00s)
+    --- PASS: TestCommandBuilder_AddIfNotEmpty/non-empty_value_with_multiple_args (0.00s)
+=== RUN   TestCommandBuilder_Build
+=== RUN   TestCommandBuilder_Build/simple_command
+=== RUN   TestCommandBuilder_Build/command_built_with_add
+=== RUN   TestCommandBuilder_Build/command_built_with_addIf_true
+=== RUN   TestCommandBuilder_Build/command_built_with_addIf_false
+=== RUN   TestCommandBuilder_Build/command_built_with_addIfNotEmpty_non-empty
+=== RUN   TestCommandBuilder_Build/command_built_with_addIfNotEmpty_empty
+=== RUN   TestCommandBuilder_Build/empty_command
+--- PASS: TestCommandBuilder_Build (0.00s)
+    --- PASS: TestCommandBuilder_Build/simple_command (0.00s)
+    --- PASS: TestCommandBuilder_Build/command_built_with_add (0.00s)
+    --- PASS: TestCommandBuilder_Build/command_built_with_addIf_true (0.00s)
+    --- PASS: TestCommandBuilder_Build/command_built_with_addIf_false (0.00s)
+    --- PASS: TestCommandBuilder_Build/command_built_with_addIfNotEmpty_non-empty (0.00s)
+    --- PASS: TestCommandBuilder_Build/command_built_with_addIfNotEmpty_empty (0.00s)
+    --- PASS: TestCommandBuilder_Build/empty_command (0.00s)
+=== RUN   TestCommandBuilder_ChainedCalls
+=== RUN   TestCommandBuilder_ChainedCalls/chain_add,_addIf,_addIfNotEmpty
+=== RUN   TestCommandBuilder_ChainedCalls/chain_with_mixed_conditions
+=== RUN   TestCommandBuilder_ChainedCalls/real_world_iptables_example
+=== RUN   TestCommandBuilder_ChainedCalls/complex_chaining_with_all_methods
+=== RUN   TestCommandBuilder_ChainedCalls/multiple_build_calls_return_same_result
+--- PASS: TestCommandBuilder_ChainedCalls (0.00s)
+    --- PASS: TestCommandBuilder_ChainedCalls/chain_add,_addIf,_addIfNotEmpty (0.00s)
+    --- PASS: TestCommandBuilder_ChainedCalls/chain_with_mixed_conditions (0.00s)
+    --- PASS: TestCommandBuilder_ChainedCalls/real_world_iptables_example (0.00s)
+    --- PASS: TestCommandBuilder_ChainedCalls/complex_chaining_with_all_methods (0.00s)
+    --- PASS: TestCommandBuilder_ChainedCalls/multiple_build_calls_return_same_result (0.00s)
+=== RUN   TestCommandBuilder_Immutability
+=== RUN   TestCommandBuilder_Immutability/modifying_returned_slice_does_not_affect_builder
+=== RUN   TestCommandBuilder_Immutability/continue_building_after_build_call
+--- PASS: TestCommandBuilder_Immutability (0.00s)
+    --- PASS: TestCommandBuilder_Immutability/modifying_returned_slice_does_not_affect_builder (0.00s)
+    --- PASS: TestCommandBuilder_Immutability/continue_building_after_build_call (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/commandbuilder	(cached)
+=== RUN   TestHead
+=== RUN   TestHead/head_with_no_lines
+=== RUN   TestHead/head_2_lines
+=== RUN   TestHead/head_0_lines
+=== RUN   TestHead/head_-1_lines
+=== RUN   TestHead/head_10_lines
+--- PASS: TestHead (0.00s)
+    --- PASS: TestHead/head_with_no_lines (0.00s)
+    --- PASS: TestHead/head_2_lines (0.00s)
+    --- PASS: TestHead/head_0_lines (0.00s)
+    --- PASS: TestHead/head_-1_lines (0.00s)
+    --- PASS: TestHead/head_10_lines (0.00s)
+=== RUN   TestTail
+=== RUN   TestTail/tail_with_no_lines
+=== RUN   TestTail/tail_2_lines
+=== RUN   TestTail/tail_0_lines
+=== RUN   TestTail/tail_-1_lines
+=== RUN   TestTail/tail_10_lines
+--- PASS: TestTail (0.00s)
+    --- PASS: TestTail/tail_with_no_lines (0.00s)
+    --- PASS: TestTail/tail_2_lines (0.00s)
+    --- PASS: TestTail/tail_0_lines (0.00s)
+    --- PASS: TestTail/tail_-1_lines (0.00s)
+    --- PASS: TestTail/tail_10_lines (0.00s)
+=== RUN   TestApply
+=== RUN   TestApply/apply_with_no_params
+=== RUN   TestApply/apply_with_head
+=== RUN   TestApply/apply_with_tail
+=== RUN   TestApply/apply_with_both_head_and_tail
+=== RUN   TestApply/apply_with_both_head_and_tail_and_apply_tail_first
+=== RUN   TestApply/apply_with_both_head_and_tail_with_tail_value_greater_than_head_value
+=== RUN   TestApply/apply_with_both_head_and_tail_with_head_value_greater_than_tail_value_and_apply_tail_first
+--- PASS: TestApply (0.00s)
+    --- PASS: TestApply/apply_with_no_params (0.00s)
+    --- PASS: TestApply/apply_with_head (0.00s)
+    --- PASS: TestApply/apply_with_tail (0.00s)
+    --- PASS: TestApply/apply_with_both_head_and_tail (0.00s)
+    --- PASS: TestApply/apply_with_both_head_and_tail_and_apply_tail_first (0.00s)
+    --- PASS: TestApply/apply_with_both_head_and_tail_with_tail_value_greater_than_head_value (0.00s)
+    --- PASS: TestApply/apply_with_both_head_and_tail_with_head_value_greater_than_tail_value_and_apply_tail_first (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/headtail	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/mcptools	[no test files]
+=== RUN   TestValidateOVNTableName
+=== RUN   TestValidateOVNTableName/Logical_Switch
+=== RUN   TestValidateOVNTableName/Logical_Router
+=== RUN   TestValidateOVNTableName/Logical_Switch_Port
+=== RUN   TestValidateOVNTableName/ACL
+=== RUN   TestValidateOVNTableName/Address_Set
+=== RUN   TestValidateOVNTableName/Port_Group
+=== RUN   TestValidateOVNTableName/Load_Balancer
+=== RUN   TestValidateOVNTableName/NAT
+=== RUN   TestValidateOVNTableName/Chassis
+=== RUN   TestValidateOVNTableName/Port_Binding
+=== RUN   TestValidateOVNTableName/Datapath_Binding
+=== RUN   TestValidateOVNTableName/Logical_Flow
+=== RUN   TestValidateOVNTableName/MAC_Binding
+=== RUN   TestValidateOVNTableName/empty
+=== RUN   TestValidateOVNTableName/starts_with_number
+=== RUN   TestValidateOVNTableName/has_hyphen
+=== RUN   TestValidateOVNTableName/has_space
+=== RUN   TestValidateOVNTableName/injection_attempt
+--- PASS: TestValidateOVNTableName (0.00s)
+    --- PASS: TestValidateOVNTableName/Logical_Switch (0.00s)
+    --- PASS: TestValidateOVNTableName/Logical_Router (0.00s)
+    --- PASS: TestValidateOVNTableName/Logical_Switch_Port (0.00s)
+    --- PASS: TestValidateOVNTableName/ACL (0.00s)
+    --- PASS: TestValidateOVNTableName/Address_Set (0.00s)
+    --- PASS: TestValidateOVNTableName/Port_Group (0.00s)
+    --- PASS: TestValidateOVNTableName/Load_Balancer (0.00s)
+    --- PASS: TestValidateOVNTableName/NAT (0.00s)
+    --- PASS: TestValidateOVNTableName/Chassis (0.00s)
+    --- PASS: TestValidateOVNTableName/Port_Binding (0.00s)
+    --- PASS: TestValidateOVNTableName/Datapath_Binding (0.00s)
+    --- PASS: TestValidateOVNTableName/Logical_Flow (0.00s)
+    --- PASS: TestValidateOVNTableName/MAC_Binding (0.00s)
+    --- PASS: TestValidateOVNTableName/empty (0.00s)
+    --- PASS: TestValidateOVNTableName/starts_with_number (0.00s)
+    --- PASS: TestValidateOVNTableName/has_hyphen (0.00s)
+    --- PASS: TestValidateOVNTableName/has_space (0.00s)
+    --- PASS: TestValidateOVNTableName/injection_attempt (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/ovndb	(cached)
+=== RUN   TestMatch
+=== RUN   TestMatch/match_pattern_with_no_lines
+=== RUN   TestMatch/match_pattern
+=== RUN   TestMatch/match_pattern_with_multiple_matches
+=== RUN   TestMatch/match_pattern_with_no_matches
+=== RUN   TestMatch/match_pattern_with_invalid_regex
+=== RUN   TestMatch/match_pattern_with_multiple_match_patterns_separated_by_|
+=== RUN   TestMatch/match_pattern_with_multiple_match_patterns_separated_by_.
+=== RUN   TestMatch/match_pattern_with_no_check_match
+=== RUN   TestMatch/no_pattern_matching_and_no_check_match
+--- PASS: TestMatch (0.00s)
+    --- PASS: TestMatch/match_pattern_with_no_lines (0.00s)
+    --- PASS: TestMatch/match_pattern (0.00s)
+    --- PASS: TestMatch/match_pattern_with_multiple_matches (0.00s)
+    --- PASS: TestMatch/match_pattern_with_no_matches (0.00s)
+    --- PASS: TestMatch/match_pattern_with_invalid_regex (0.00s)
+    --- PASS: TestMatch/match_pattern_with_multiple_match_patterns_separated_by_| (0.00s)
+    --- PASS: TestMatch/match_pattern_with_multiple_match_patterns_separated_by_. (0.00s)
+    --- PASS: TestMatch/match_pattern_with_no_check_match (0.00s)
+    --- PASS: TestMatch/no_pattern_matching_and_no_check_match (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/pattern	(cached)
+=== RUN   TestTimeoutParams_ToDuration
+=== RUN   TestTimeoutParams_ToDuration/timeout_is_0
+=== RUN   TestTimeoutParams_ToDuration/timeout_is_1
+=== RUN   TestTimeoutParams_ToDuration/timeout_is_10
+=== RUN   TestTimeoutParams_ToDuration/timeout_is_max
+=== RUN   TestTimeoutParams_ToDuration/timeout_is_just_over_max
+--- PASS: TestTimeoutParams_ToDuration (0.00s)
+    --- PASS: TestTimeoutParams_ToDuration/timeout_is_0 (0.00s)
+    --- PASS: TestTimeoutParams_ToDuration/timeout_is_1 (0.00s)
+    --- PASS: TestTimeoutParams_ToDuration/timeout_is_10 (0.00s)
+    --- PASS: TestTimeoutParams_ToDuration/timeout_is_max (0.00s)
+    --- PASS: TestTimeoutParams_ToDuration/timeout_is_just_over_max (0.00s)
+=== RUN   TestTimeoutParams_WithTimeout
+=== RUN   TestTimeoutParams_WithTimeout/timeout_is_0
+=== RUN   TestTimeoutParams_WithTimeout/timeout_is_1
+=== RUN   TestTimeoutParams_WithTimeout/timeout_is_10
+=== RUN   TestTimeoutParams_WithTimeout/timeout_is_max
+=== RUN   TestTimeoutParams_WithTimeout/timeout_is_just_over_max
+--- PASS: TestTimeoutParams_WithTimeout (0.00s)
+    --- PASS: TestTimeoutParams_WithTimeout/timeout_is_0 (0.00s)
+    --- PASS: TestTimeoutParams_WithTimeout/timeout_is_1 (0.00s)
+    --- PASS: TestTimeoutParams_WithTimeout/timeout_is_10 (0.00s)
+    --- PASS: TestTimeoutParams_WithTimeout/timeout_is_max (0.00s)
+    --- PASS: TestTimeoutParams_WithTimeout/timeout_is_just_over_max (0.00s)
+PASS
+ok  	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/utils/timeout	(cached)
+?   	github.com/ovn-kubernetes/ovn-kubernetes-mcp/pkg/version	[no test files]
+Final scan...
+go build -o /home/dfarrell07/ovnk/tmp/fix-go-cves-live/ovn-kubernetes-mcp/_output/ovnk-mcp-server cmd/ovnk-mcp-server/main.go
+[0000]  INFO grype version: 0.120.1
+[0000]  WARN no explicit name and version provided for directory source, deriving artifact ID from the given path (which is not ideal) from=syft
+[0004]  INFO task completed elapsed=114.093µs from=syft task=environment-cataloger
+[0004]  INFO task completed elapsed=173.341µs from=syft task=java-pom-cataloger
+[0004]  INFO task completed elapsed=5.184045ms from=syft task=perl-cpan-meta-cataloger
+[0004]  INFO task completed elapsed=5.16202ms from=syft task=dpkg-db-cataloger
+[0004]  INFO task completed elapsed=5.181406ms from=syft task=apk-db-cataloger
+[0004]  INFO task completed elapsed=172.102µs from=syft task=dotnet-packages-lock-cataloger
+[0004]  INFO task completed elapsed=5.448836ms from=syft task=swipl-pack-cataloger
+[0004]  INFO task completed elapsed=5.480565ms from=syft task=ruby-gemfile-cataloger
+[0004]  INFO task completed elapsed=5.546149ms from=syft task=conan-cataloger
+[0004]  INFO task completed elapsed=5.581856ms from=syft task=rust-cargo-lock-cataloger
+[0004]  INFO task completed elapsed=5.646758ms from=syft task=vcpkg-manifest-cataloger
+[0004]  INFO task completed elapsed=5.711146ms from=syft task=php-composer-lock-cataloger
+[0004]  INFO task completed elapsed=5.74715ms from=syft task=dart-pubspec-lock-cataloger
+[0004]  INFO task completed elapsed=5.884882ms from=syft task=rpm-archive-cataloger
+[0004]  INFO task completed elapsed=5.970203ms from=syft task=r-package-cataloger
+[0004]  INFO task completed elapsed=6.073616ms from=syft task=dart-pubspec-cataloger
+[0004]  INFO task completed elapsed=6.209123ms from=syft task=rpm-db-cataloger
+[0004]  INFO task completed elapsed=6.256279ms from=syft task=java-gradle-lockfile-cataloger
+[0004]  INFO task completed elapsed=6.324157ms from=syft task=ruby-gemspec-cataloger
+[0004]  INFO task completed elapsed=6.369896ms from=syft task=cocoapods-cataloger
+[0004]  INFO task completed elapsed=6.429137ms from=syft task=elixir-mix-lock-cataloger
+[0004]  INFO task completed elapsed=6.423925ms from=syft task=python-package-cataloger
+[0004]  INFO task completed elapsed=6.480705ms from=syft task=php-pear-serialized-cataloger
+[0004]  INFO task completed elapsed=6.562393ms from=syft task=javascript-lock-cataloger
+[0004]  INFO task completed elapsed=6.661533ms from=syft task=portage-cataloger
+[0004]  INFO task completed elapsed=6.723839ms from=syft task=alpm-db-cataloger
+[0004]  INFO task completed elapsed=6.681218ms from=syft task=swift-package-manager-cataloger
+[0004]  INFO task completed elapsed=6.787709ms from=syft task=deb-archive-cataloger
+[0004]  INFO task completed elapsed=6.753664ms from=syft task=haskell-cataloger
+[0004]  INFO task completed elapsed=6.807224ms from=syft task=erlang-otp-application-cataloger
+[0004]  INFO task completed elapsed=6.803258ms from=syft task=erlang-rebar-lock-cataloger
+[0004]  INFO task completed elapsed=7.178325ms from=syft task=opam-cataloger
+[0004]  INFO task completed elapsed=1.765707ms from=syft task=lua-rock-cataloger
+[0004]  INFO task completed elapsed=2.229907ms from=syft task=python-installed-package-cataloger
+[0004]  INFO task completed elapsed=2.316549ms from=syft task=java-archive-cataloger
+[0004]  INFO task completed elapsed=3.244051ms from=syft task=perl-cpan-installed-cataloger
+[0004]  INFO task completed elapsed=10.535224ms from=syft task=binary-classifier-cataloger
+[0004]  INFO task completed elapsed=11.272172ms from=syft task=elf-binary-package-cataloger
+[0004]  INFO task completed elapsed=21.708484ms from=syft task=cargo-auditable-binary-cataloger
+[0004]  INFO task completed elapsed=18.820966ms from=syft task=homebrew-cataloger
+[0004]  INFO task completed elapsed=23.321658ms from=syft task=snap-cataloger
+[0004]  INFO task completed elapsed=24.049154ms from=syft task=gguf-cataloger
+[0004]  INFO task completed elapsed=25.070849ms from=syft task=safetensors-cataloger
+[0004]  INFO task completed elapsed=31.440535ms from=syft task=java-jvm-cataloger
+[0004]  INFO task completed elapsed=31.364096ms from=syft task=conda-meta-cataloger
+[0004]  INFO task completed elapsed=31.733031ms from=syft task=wordpress-plugins-cataloger
+[0004]  INFO task completed elapsed=31.722316ms from=syft task=php-interpreter-cataloger
+[0004]  INFO task completed elapsed=31.617517ms from=syft task=terraform-lock-cataloger
+[0004]  INFO task completed elapsed=38.571411ms from=syft task=pe-binary-package-cataloger
+[0004]  INFO task completed elapsed=39.955095ms from=syft task=apple-app-bundle-cataloger
+[0004]  INFO task completed elapsed=48.738386ms from=syft task=linux-kernel-cataloger
+[0004]  INFO task completed elapsed=49.388496ms from=syft task=github-action-workflow-usage-cataloger
+[0004]  INFO task completed elapsed=60.183422ms from=syft task=nix-cataloger
+[0004]  INFO task completed elapsed=167.039078ms from=syft task=github-actions-usage-cataloger
+[0004]  INFO task completed elapsed=264.052492ms from=syft task=dotnet-deps-binary-cataloger
+[0004]  INFO task completed elapsed=520.244327ms from=syft task=graalvm-native-image-cataloger
+[0005]  INFO task completed elapsed=981.109931ms from=syft task=go-module-binary-cataloger
+[0007]  INFO loaded DB status=valid time=7.197776965s
+[0008]  INFO task completed elapsed=3.934098696s from=syft task=go-module-file-cataloger
+[0008]  INFO task completed elapsed=597ns from=syft task=file-content-cataloger
+[0008]  INFO task completed elapsed=4.443922ms from=syft task=file-metadata-cataloger
+[0008]  INFO task completed elapsed=403.141253ms from=syft task=file-executable-cataloger
+[0008]  INFO task completed elapsed=548.663745ms from=syft task=file-digest-cataloger
+[0008]  INFO task completed elapsed=26.409013ms from=syft task=relationships-cataloger
+[0008]  INFO task completed elapsed=7.995903ms from=syft task=unknowns-labeler
+[0008]  INFO task completed elapsed=18.999µs from=syft task=os-feature-detection
+[0008]  INFO gathered packages packages=199 time=8.649523998s
+[0009]  INFO ignoring 1 matches due to user-provided ignore rules
+[0009]  INFO found 1 vulnerability matches across 199 packages
+[0009]  INFO ignored 1 vulnerability matches
+[0009]  INFO found vulnerability matches time=525.162625ms
+No vulnerabilities found
+
+--- Subagent Verification ---
+
+Verification iteration 1/3...
+  Companion: scan-regression...
+  Companion: existing-entries...
+  Companion: fix-availability...
+  Companion: yaml-integrity...
+  Subagent: existing-entries...
+  Subagent: fix-availability...
+  Subagent: scan-regression...
+  Subagent: yaml-integrity...
+  existing-entries: PASS (issues: 0)
+  fix-availability: PASS (issues: 0)
+  scan-regression: PASS (issues: 0)
+  yaml-integrity: PASS (issues: 0)
+All subagents passed.
+All CVEs handled deterministically. Skipping agent review.
+
+--- Final Rescan Gate ---
+Clean: no actionable CVEs remain.
+
+--- Summary: ovn-kubernetes-mcp/main ---
+Fix branch: fix-main-cves-2026-10-15
+Fixed: 4 pkgs / 22 CVEs · Ignored: 1 · Needs Review: 0 · Outstanding: 0 · Run time: 188s
+FIXED: golang.org/x/mod v0.40.0 for GO-2026-6179 GO-2026-6180 at /go.mod
+FIXED: golang.org/x/net v0.60.0 for GO-2026-6603 ... (5 CVEs)
+FIXED: golang.org/x/text v0.42.0 for GO-2026-6629 at /go.mod
+IGNORED: k8s.io/kubernetes (no fix available) for GO-2025-3547
+FIXED: stdlib go 1.26.9 for GO-2026-6603 ... (9 CVEs)
+
+(4 commits — see Commits: below)
+Commits:
+1f1245b Bump Go to 1.26.9 for stdlib CVEs
+3649a5e Ignore k8s.io/kubernetes CVEs (no fix available)
+1855323 Bump x/net for CVEs
+cac345b Bump x/mod for CVEs
+
+PR command:
+git push fork fix-main-cves-2026-10-15 && \
+gh pr create \
+  --title Fix\ CVEs\ in\ main \
+  --body See\ commit\ messages\ for\ details. \
+  --base main \
+  --head dfarrell07:fix-main-cves-2026-10-15 \
+  --assignee "@me"
+exit=0

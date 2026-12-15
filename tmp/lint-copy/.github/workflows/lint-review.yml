@@ -1,0 +1,28 @@
+# Separate workflow for posting lint review comments on PRs.
+# The lint workflow runs with a read-only token (safe for fork PRs that
+# execute custom linter rules via subprocess). This workflow triggers
+# after it completes, downloads the report artifact, and posts comments
+# with a write-capable token — without ever checking out untrusted code.
+name: Lint Review
+
+on:
+  workflow_run:
+    workflows: ["Lint Plugins"]
+    types: [completed]
+
+jobs:
+  review:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Post review comments
+        uses: stbenjam/skillsaw/review@8daf5329069961267553829de3064c2c352222b2 # v0.19.0

@@ -1,0 +1,148 @@
+# skillsaw configuration
+# https://github.com/stbenjam/skillsaw
+version: "0.19.0"
+strict: true
+
+rules:
+  # Supply chain protection rules
+  hooks-dangerous:
+    enabled: true
+    severity: error
+  hooks-prohibited:
+    enabled: true
+    severity: error
+    allowlist:
+      - "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/gofmt.sh"
+      - "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/notify.sh '🔔 Claude Code' 'Claude needs your input'"
+      - "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/notify.sh '✅ Claude Code' 'Claude finished your task'"
+      - "${CLAUDE_PLUGIN_ROOT}/scripts/ensure-precommit.sh"
+      - "${CLAUDE_PLUGIN_ROOT}/hooks/stop-hook.sh"
+      - "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/start-collector.sh"
+      - "bash ${CLAUDE_PLUGIN_ROOT}/hooks/scripts/stop-collector.sh"
+  settings-dangerous:
+    enabled: true
+    severity: error
+
+  # Plugins should not enable non-allowlisted MCP servers
+  mcp-prohibited:
+    enabled: true
+    severity: error
+    allowlist:
+      - gopls
+      - atlassian
+      - openshift-ci-mcp
+      - ship-status
+
+  # Instruction files (AGENTS.md, CLAUDE.md, GEMINI.md) must be valid, non-empty with valid references
+  instruction-file-valid:
+    enabled: true
+  instruction-imports-valid:
+    enabled: true
+
+  # SKILL.md must have valid frontmatter with name and description
+  agentskill-valid:
+    enabled: true
+  agentskill-description:
+    enabled: true
+  # SKILL.md must have valid frontmatter with name and description
+  agentskill-name:
+    enabled: true
+  # SKILL.md must have valid frontmatter with name and description
+  agentskill-rename-refs:
+    enabled: true
+  content-weak-language:
+    enabled: true
+  content-cognitive-chunks:
+    enabled: true
+    severity: warning
+  content-tautological:
+    enabled: true
+
+  # Detect executable dynamic context embedded in Markdown
+  security-dynamic-context:
+    enabled: true
+    severity: warning
+    allowlist:
+      - '"${CLAUDE_PLUGIN_ROOT}/scripts/setup-generate-docs.sh" $ARGUMENTS'
+      - "gh api repos/openshift/console/contents/frontend/packages/console-dynamic-plugin-sdk/release-notes --jq '.[].name'"
+
+  # Flag oversized context that should be split into linked references
+  content-progressive-disclosure:
+    enabled: true
+    severity: warning
+    limits:
+      skill: 6500
+
+  # Detect repeated inline tool invocations that should become reusable scripts
+  content-inline-tool-examples:
+    enabled: true
+    severity: warning
+
+  # TODO: ai-helpers has many skills way over budget, including one with 20K tokens
+  context-budget:
+    enabled: false
+  # Detect potential API keys, tokens, and passwords in instruction files
+  content-embedded-secrets:
+    enabled: true
+    severity: error
+
+  # Detect markdown links where the target file does not exist
+  content-broken-internal-reference:
+    enabled: true
+    severity: error
+
+  # Detect prohibitions without a positive alternative (agent has no path forward)
+  content-negative-only:
+    enabled: false # TODO: enable
+
+  # Detect bare path-like strings not wrapped in markdown link syntax
+  content-unlinked-internal-reference:
+    enabled: false # TODO: Should be turned on and elevated, but has some false positives
+
+  # Too many false positives in examples
+  content-placeholder-text:
+    enabled: false
+    severity: warning
+
+  # .coderabbit.yaml must be valid YAML
+  coderabbit-yaml-valid:
+    enabled: true
+    severity: error
+
+  # Every plugin must have an OWNERS file
+  plugin-owners-required:
+    enabled: true
+    severity: error
+
+  # Agent color frontmatter must be hex or opencode preset (not CSS names)
+  opencode-agent-color:
+    enabled: true
+    severity: error
+
+  # Eval case directories must be named case-NNNN (no answer-leaking slug)
+  eval-case-name:
+    enabled: true
+    severity: error
+  # Every eval case must be registered in its eval's README index
+  eval-case-registered:
+    enabled: true
+    severity: error
+
+# Load custom rules from these files
+custom-rules:
+  - ".skillsaw/owners_rule.py"
+  - ".skillsaw/opencode_color_rule.py"
+  - ".skillsaw/eval_case_rule.py"
+
+# Exclude patterns (glob format)
+# Use exclude: [] to disable all excludes including defaults
+exclude:
+  - ".work/**"
+  - "**/__pycache__/**"
+  - "node_modules/**"
+  - "**/template/**"
+  - "**/templates/**"
+  - "**/_template/**"
+
+# Additional markdown files to run content rules on (glob format)
+content-paths: []
